@@ -728,3 +728,9 @@ Format: `YYYY-MM-DD — name — source`.
 
 <!-- 2026-11-28 run -->
 2026-11-28 — Canva MCP on-brand video generation in Claude/ChatGPT (Seedance 2.5, Magic Layers; ~Nov 27; limits unverified) — canva.com/newsroom/news/canva-mcp-video-generation (Tier 2)
+
+<!-- 2026-11-29 run -->
+2026-11-29 — TrojanPony campaign: fake "improved" Claude Code skills/plugins on GitHub drop MopsStealer (487 repos, 413 forks; AIR Security, Nov 26; still evading scanners) — mlq.ai/news/fake-claude-code-skills-spread-a-windows-stealer-to-487-github-repos/ (Tier 2/4)
+2026-11-29 — tornikeo/declaude (agent-config forensic scanner + skill: planted rules, silent overrides, hidden denials, secret leaks; MIT ★43, created Nov 28) — github.com/tornikeo/declaude (Tier 4)
+2026-11-29 — shifulegend/claude-ready (/claude-ready repo audit + lean CLAUDE.md/rules/permissions/hooks scaffold; MIT ★66, created Nov 28) — github.com/shifulegend/claude-ready (Tier 4)
+2026-11-29 — Jokudneh/mcp-sentinel (zero-dep stdio MCP firewall + JSONL flight recorder; MIT ★14, created Nov 27) — github.com/Jokudneh/mcp-sentinel (Tier 4)

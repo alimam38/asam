@@ -1019,3 +1019,11 @@ Format: `YYYY-MM-DD — name — reason — source`.
 2026-11-29 — CAUTION, likely spam: jaronhonda387-design/coregold-usdt-vcc-… and ozanazhuang-eng/coregold-usdt-vcc-… (USDT/virtual-card "MCP billing guides", 20+★ in a day, no license) — star-farm pattern; do not open — github.com (Tier 4)
 2026-11-29 — Off-focus GitHub churn (Nov 27–29): Emirborovac/phone-connector-for-claude, jasonc00person/claude-copy-style, jasonlee-breadcrumb/motion-reel, matheusmongarde/pagecraft, threeaus/minigame-skills, Blender/3D skills (kg-to-3d, blender-cars, manifest), karthikrshet/x-agent-kit, qduijvh04/MCP-Server-Lighter (crypto), pierridotite/reponebula (directory), peterpetir123/hafs, trustabl/trustabl-forge-action — no venture fit (Tier 4)
 2026-11-29 — Lending/banking MCP search: only repeats (Blend, Nymbus, Bud, Carrington, LoanPro, Wolters Kluwer) — no new increment (Tier 2)
+
+2026-11-30 — Claude Code / anthropics skills/plugins/knowledge-work repos: no release after 2.1.332, no commits since Nov 28 — (Tier 1)
+2026-11-30 — ayghri/i-have-adhd (answer-first output-style skill; MIT, ★63k claimed, created May) — generic output style; your standing preferences already cover it; star count unusually high, verify before trusting — github.com/ayghri/i-have-adhd (Tier 4)
+2026-11-30 — munimtechnologies/munim-computer-use (Apache-2.0 computer-use MCP, ★45) — duplicates built-in computer use — github.com/munimtechnologies/munim-computer-use (Tier 4)
+2026-11-30 — Microsoft Agent Governance Toolkit MCP extensions for .NET (May 21) [backfill] — Aegis-adjacent but .NET, not your FastAPI stack — devblogs.microsoft.com/dotnet/announcing-agent-governance-toolkit-mcp-extensions-for-dotnet (Tier 2)
+2026-11-30 — "Claude Cowork skills merge with chat and projects" (Faribai, Nov 28) — increment of the unified Plugins page (11-24) — faribai.com (Tier 4 press)
+2026-11-30 — davila7/claude-code-templates #1780 (destiny-verify MCP + audit skill submission) — unreviewed third-party submission — github.com (Tier 4)
+2026-11-30 — Off-focus GitHub churn: jianshuo/claude-skills (video production/WeChat), kajisho5/ffmpeg-skill & Oldcircle/geo-sleuth (already seen), Graphify (seen), NVIDIA SkillSpector (seen) — (Tier 4)

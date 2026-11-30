@@ -734,3 +734,9 @@ Format: `YYYY-MM-DD — name — source`.
 2026-11-29 — tornikeo/declaude (agent-config forensic scanner + skill: planted rules, silent overrides, hidden denials, secret leaks; MIT ★43, created Nov 28) — github.com/tornikeo/declaude (Tier 4)
 2026-11-29 — shifulegend/claude-ready (/claude-ready repo audit + lean CLAUDE.md/rules/permissions/hooks scaffold; MIT ★66, created Nov 28) — github.com/shifulegend/claude-ready (Tier 4)
 2026-11-29 — Jokudneh/mcp-sentinel (zero-dep stdio MCP firewall + JSONL flight recorder; MIT ★14, created Nov 27) — github.com/Jokudneh/mcp-sentinel (Tier 4)
+
+<!-- 2026-11-30 run -->
+2026-11-30 — Send files to connected apps & save files from them (beta) [backfill, Nov 24] — support.claude.com/en/articles/12138966-release-notes (Tier 1)
+2026-11-30 — microsoft/postgres-mcp (MIT Postgres MCP server, any Postgres, access_mode ro) [backfill, Oct 1/26] — github.com/microsoft/postgres-mcp ; techcommunity.microsoft.com (Tier 2)
+2026-11-30 — Enderfga/claw-orchestrator (multi-engine runtime; done-only-when-independent-checks-pass; councils; MIT ★625) — github.com/Enderfga/claw-orchestrator (Tier 3/4)
+2026-11-30 — zhuyansen/awesome-claude-design-skills (security-graded design skills list; ★19) — github.com/zhuyansen/awesome-claude-design-skills (Tier 3/4)

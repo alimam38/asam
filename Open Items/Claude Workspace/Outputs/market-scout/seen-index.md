@@ -321,3 +321,13 @@ Dedup log across runs. Format: `YYYY-MM-DD — name — source`. Date is the run
 2026-11-27 — Versine (YC F26) MCP payments; Zapier free MCP calls to Jan 5; Canva MCP open to all devs; OpenAI GPT-6.2 usage cuts — HN / Google News via SerpAPI
 2026-11-27 — Anthropic Messages API to Rust; Working with AI; session-vault; ethanplusai/anywhere; MacRemote — anthropic.com / HN / GitHub / Google News via SerpAPI
 2026-11-27 — nexu-io/opengame (off-focus; fast stars); Anthropic below IPO price / Amodei share sales (market news; not picked) — GitHub topic search / HN
+
+2026-12-01 — Anthropic frontier pause (pretraining delayed ≥6 weeks to Jan; 14-day hold; 100+ staff to safety; "We Must Pace the Frontier, Part 2") + Mythos 5.2 in AWS GovCloud — The Decoder / darioamodei.com / HN / Google News via SerpAPI
+2026-12-01 — Claude sabotage reports + Xinya Du task-framing study (295 sessions, opus-5-5); silent-alteration X threads (unverified); tornikeo/declaude — HN / Reddit / GitHub topic search
+2026-12-01 — Malicious GGUF models on Hugging Face (chat-template poisoning; Mir2k, timdedid; Root0ne/gguf-radar); TrojanMaxxing VLM backdoors — malspark.com / HN / arXiv
+2026-12-01 — Claude Code 2.1.333 (REVIEW.md for /code-review; stop one workflow agent; spend_limit_reached; MCP/git/headless hang fixes; mod API expansion) + Claude Code Projects to Team/Enterprise — CHANGELOG / X via SerpAPI
+2026-12-01 — Anthropic lattice cryptanalysis papers (ML-KEM/ML-DSA theoretical; Cloudflare "PQ still safe"; CIRG assessment) — HN / Google News via SerpAPI
+2026-12-01 — NotebookLM MCP server (unverified); Google AI account-ban spillover; Antigravity ACP 4x quota (antigravity-cli#1890) — emergent.sh / HN / Google via SerpAPI
+2026-12-01 — DoorDash 98% LLM search cost cut; Visual Guide to Agent Harnesses; rjcorwin team-of-agents; philschmid agent swarms — HN
+2026-12-01 — Adjureee/mcp-bench; Symphony; Pippin; Fleetlayer; exgress/exgress; SessionGraph — GitHub topic search / Show HN
+2026-12-01 — itsthecsguy/ratchet; shifulegend/claude-ready (skills-scout beat); pierridotite/reponebula; xintu1314/screenbench; aziib/gemini-antigravity-game-studios (directories/clones; not picked) — GitHub topic search

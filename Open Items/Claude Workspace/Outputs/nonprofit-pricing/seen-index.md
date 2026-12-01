@@ -55,3 +55,8 @@ Format: `YYYY-MM-DD — program/vendor — source`.
 2026-11-06 — Constant Contact nonprofit prepay (20% for 6 mo / 30% for 12 mo; IRS determination letter; confirm before buying) — https://knowledgebase.constantcontact.com/email-digital-marketing/articles/KnowledgeBase/5374-non-profit-discount-and-sales-tax-exemption-information
 2026-11-06 — Mailchimp nonprofit (15% off; EIN; request before purchase) — https://mailchimp.com/help/about-nonprofit-discount/
 2026-11-06 — Checked/dropped: Cloudflare for Startups nonprofit track (cohort closed 2025-12-01; edu institutions excluded); Claude for Open Source (individual OSS maintainers; closed 2026-06-30)
+2026-12-01 — TechSoup Cyber Week 2026 (Nov 30–Dec 4; 50%+ off admin fees: AWS credit $48/$95/$238, Asana 62.5%, Foxit, BambooHR, Norton/Avast) — https://page.techsoup.org/cyber-week-2026
+2026-12-01 — Sentry for Good (free sponsored account, high quotas; 501(c)(3)) — https://sentry.io/for/good
+2026-12-01 — Docusign for Nonprofits (30% eSignature / 50% IAM first 25 seats; annual; Goodstack) — https://goodstack.org/software-discounts/docusign
+2026-12-01 — Sanity non-profit plan (free Growth-equivalent, 25 users; small edu eligible; needs project ID) — https://www.sanity.io/docs/platform-management/non-profit-plan
+2026-12-01 — Checked/dropped: Resend for Nonprofits (excludes schools + religious congregations); Grammarly for Nonprofits (discontinued); Postman for Nonprofits (page 404); Figma (no nonprofit program)

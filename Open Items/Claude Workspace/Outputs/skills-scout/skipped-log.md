@@ -1027,3 +1027,9 @@ Format: `YYYY-MM-DD — name — reason — source`.
 2026-11-30 — "Claude Cowork skills merge with chat and projects" (Faribai, Nov 28) — increment of the unified Plugins page (11-24) — faribai.com (Tier 4 press)
 2026-11-30 — davila7/claude-code-templates #1780 (destiny-verify MCP + audit skill submission) — unreviewed third-party submission — github.com (Tier 4)
 2026-11-30 — Off-focus GitHub churn: jianshuo/claude-skills (video production/WeChat), kajisho5/ffmpeg-skill & Oldcircle/geo-sleuth (already seen), Graphify (seen), NVIDIA SkillSpector (seen) — (Tier 4)
+
+2026-12-01 — "Claude Code Projects opened to Team & Enterprise" (X trending / Instagram, Dec 1) — unverified; official claude.com/blog/projects-redesigned still says Team/Enterprise "later". Watch item; Projects relaunch seen 09-19 — (Tier 4)
+2026-12-01 — Claude Code managed-marketplace auto-update default (extraKnownMarketplaces auto-update on/after Nov 30, flagged in 2.1.331) — increment of 11-27 item; note supply-chain angle vs TrojanPony — (Tier 1)
+2026-12-01 — Repeats in last-24h results: google/skills (=11-20), JuliusBrussee/caveman (=06-22), remotion-dev/skills (=07-05), install-as-app desktop artifacts (=11-25), "MCP servers can ship skills" reels (=11-25 Skills over MCP) — (Tier 1–4)
+2026-12-01 — Off-focus last-24h GitHub/news: michtio/craftcms-claude-skills (Craft CMS), corelight/blast-radius-skills (SOC/EDR triage, BSD-3, ★0), pacxio packaging-CAD plugin (awesome-claude-code #3761), SpillwaveSolutions skills, microsoft/apm #5701 (plugin-routing bug), Viddo AI remote MCP (76 video/image models, Nov 30) — no venture fit (Tier 2/4)
+2026-12-01 — Lane searches K-12 / lending-fintech MCP / agent-governance gateways: only repeats or pre-window vendor pages — no new increment (Tier 2)

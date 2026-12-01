@@ -740,3 +740,7 @@ Format: `YYYY-MM-DD — name — source`.
 2026-11-30 — microsoft/postgres-mcp (MIT Postgres MCP server, any Postgres, access_mode ro) [backfill, Oct 1/26] — github.com/microsoft/postgres-mcp ; techcommunity.microsoft.com (Tier 2)
 2026-11-30 — Enderfga/claw-orchestrator (multi-engine runtime; done-only-when-independent-checks-pass; councils; MIT ★625) — github.com/Enderfga/claw-orchestrator (Tier 3/4)
 2026-11-30 — zhuyansen/awesome-claude-design-skills (security-graded design skills list; ★19) — github.com/zhuyansen/awesome-claude-design-skills (Tier 3/4)
+
+<!-- 2026-12-01 run -->
+2026-12-01 — Claude Security plugin as GitHub Action (PR vuln review, merge-blocking status check) + Vulnerability Triage (SARIF ranking) + attack-surface analysis (beta; Nov 30/Dec 1; API-key auth only) — gbhackers.com/claude-code-security-plugin-scans-github-pull-requests/ ; code.claude.com/docs/en/claude-security (Tier 1 via Tier 2)
+2026-12-01 — xtieume/proveit (spec→tests→shipped skills; done only when a check proves it; MIT ★5) — github.com/xtieume/proveit (Tier 4)

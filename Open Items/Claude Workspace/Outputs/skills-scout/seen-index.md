@@ -744,3 +744,7 @@ Format: `YYYY-MM-DD — name — source`.
 <!-- 2026-12-01 run -->
 2026-12-01 — Claude Security plugin as GitHub Action (PR vuln review, merge-blocking status check) + Vulnerability Triage (SARIF ranking) + attack-surface analysis (beta; Nov 30/Dec 1; API-key auth only) — gbhackers.com/claude-code-security-plugin-scans-github-pull-requests/ ; code.claude.com/docs/en/claude-security (Tier 1 via Tier 2)
 2026-12-01 — xtieume/proveit (spec→tests→shipped skills; done only when a check proves it; MIT ★5) — github.com/xtieume/proveit (Tier 4)
+
+<!-- 2026-12-02 run -->
+2026-12-02 — Claude Code 2.1.333/2.1.334 (REVIEW.md + folder-level REVIEW.md for /code-review; stop one agent of a workflow; plugin validate checks; mod hooks session.load/ui.key/tool.run; MCP dialog Reconnect-before-Authenticate; Nov 30/Dec 1) — code.claude.com/docs/en/changelog (Tier 1)
+2026-12-02 — New Projects (beta) for Team & Enterprise plans (owner enables in Org settings; Nov 30) — support.claude.com/en/articles/12138966-release-notes (Tier 1)

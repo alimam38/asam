@@ -748,3 +748,12 @@ Format: `YYYY-MM-DD — name — source`.
 <!-- 2026-12-02 run -->
 2026-12-02 — Claude Code 2.1.333/2.1.334 (REVIEW.md + folder-level REVIEW.md for /code-review; stop one agent of a workflow; plugin validate checks; mod hooks session.load/ui.key/tool.run; MCP dialog Reconnect-before-Authenticate; Nov 30/Dec 1) — code.claude.com/docs/en/changelog (Tier 1)
 2026-12-02 — New Projects (beta) for Team & Enterprise plans (owner enables in Org settings; Nov 30) — support.claude.com/en/articles/12138966-release-notes (Tier 1)
+
+<!-- 2026-12-03 run -->
+2026-12-03 — Claude Code 2.1.335 (claude mcp add --web; cloud sessions load repo .claude/skills plugins/mods; /claude-api harness-audit; Interrupt hook; requiredByOrganization; /access; Dec 3) — code.claude.com/docs/en/changelog (Tier 1)
+2026-12-03 — Claude Sonnet 4.5 retired on Claude API + Analytics API new-projects endpoint + Compliance API new-projects coverage (Nov 30) — platform.claude.com/docs/en/release-notes/overview (Tier 1)
+2026-12-03 — Claude on-premises via AWS AI Factories (Dec 2) — techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/ (Tier 2 on Tier 1)
+2026-12-03 — finlynq/finlynq (AGPL personal-finance app w/ first-party MCP, Docker self-host; ★39) — github.com/finlynq/finlynq (Tier 4)
+2026-12-03 — pgEdge/ai-dba-workbench (Postgres monitoring: MCP server + web UI + collector; ★51) — github.com/pgEdge/ai-dba-workbench (Tier 2/3)
+2026-12-03 — ThomasXin50/skillscout (find/vet/pin-install skills, MCP servers, plugins; ★2) — github.com/ThomasXin50/skillscout (Tier 4)
+2026-12-03 — loverobusta/claude-gatekeeper-plugin (secret/IP placeholder masking before model; ★2) — github.com/loverobusta/claude-gatekeeper-plugin (Tier 4)

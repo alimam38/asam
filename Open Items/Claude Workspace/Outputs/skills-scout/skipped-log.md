@@ -1040,3 +1040,12 @@ Format: `YYYY-MM-DD — name — reason — source`.
 2026-12-02 — Education SIS MCP listings: tixuz/openemis-mcp-pro (glama), Espen D6 MCP server (lobehub), SimpliTrain learning-data MCP — no launch date in window; Recess watch items, verify before surfacing (Tier 2/4)
 2026-12-02 — Repeats in last-24h results: aws/agent-toolkit-for-aws (=09-04), sergebulaev/x-skills (seen), morluto/rea (=11-08), zhuyansen/awesome-claude-video-skills (seen), Skills over MCP public beta coverage (=11-25), 2.1.331 optionalDependencies (=11-27) — (Tier 1–4)
 2026-12-02 — Lane searches agent-governance / lending-fintech MCP: only pre-window pages (Microsoft Agent Governance Toolkit, MintMCP, Lumos, Holvi, Subaio) — no new increment (Tier 2)
+
+2026-12-03 — Claude Managed Agents on Amazon Bedrock (beta, Dec 1) — Managed Agents increment; Bedrock off-stack — platform.claude.com release notes (Tier 1)
+2026-12-03 — anthropics/skills #2327 claude-api skill update (Fable 5.2, API version 2026-10-21; Dec 1) — increment of claude-api skill (09-03); folded into 2.1.335 note — github.com/anthropics/skills (Tier 1)
+2026-12-03 — Claude Desktop: Code Mode coming to the Code tab (admin opt-out via CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=0; Dec 2) + v18.19841.1 (bundles CC 2.1.334) — increment of Code Mode (11-13/11-25) — claude.com/docs/cowork/changelog (Tier 1)
+2026-12-03 — claude-plugins-official Dec 1–2: code-modernization 1.2.0 (rule-extraction depth, agent count approval), scan-plugins large-plugin review pin, convex plugin removed, slack/neon/aws-startup-advisor bumps — routine churn (Tier 1)
+2026-12-03 — PrefectHQ/fastmcp #7025/#7027 (Client.read_skill manifest/duplicate-resource bugs) — increment of FastMCP 4.2 skills-over-MCP (11-17) (Tier 2)
+2026-12-03 — Off-focus last-24h GitHub: BetterStackHQ/claude-plugin (incident/telemetry), Cognigy/cognigy-plugin, deeplethe/utopia (KB MCP), storytold/autocraft, oaslananka/kicad-mcp-pro, HKUDS/Vibe-Trading, icoretech/codex-pooler, alexnodeland/fabrication (3D printing), klove-app/saga-mcp (Romanian accounting), RK905/baton (agent context handoff), easyimate-mcp, metadata-skills (paid ads) — no venture fit (Tier 2/4)
+2026-12-03 — Repeats in last-24h results: NVIDIA/skills (=09-05), CrowdStrike/foundry-skills (=08-30), cathrynlavery/diagram-design (=09-12), virgiliojr94/book-to-skill (=09-01), nvidia/auto-ontology (=11-06 via MCP wrapper), Carrington Labs / Nymbus / Bud lending MCPs (=11-08/11-29) — (Tier 2/4)
+2026-12-03 — Lane searches K-12 / agent-governance / Populi / grants: no in-window items (Tier 2)

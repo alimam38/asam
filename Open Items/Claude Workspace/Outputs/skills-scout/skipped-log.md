@@ -1049,3 +1049,17 @@ Format: `YYYY-MM-DD — name — reason — source`.
 2026-12-03 — Off-focus last-24h GitHub: BetterStackHQ/claude-plugin (incident/telemetry), Cognigy/cognigy-plugin, deeplethe/utopia (KB MCP), storytold/autocraft, oaslananka/kicad-mcp-pro, HKUDS/Vibe-Trading, icoretech/codex-pooler, alexnodeland/fabrication (3D printing), klove-app/saga-mcp (Romanian accounting), RK905/baton (agent context handoff), easyimate-mcp, metadata-skills (paid ads) — no venture fit (Tier 2/4)
 2026-12-03 — Repeats in last-24h results: NVIDIA/skills (=09-05), CrowdStrike/foundry-skills (=08-30), cathrynlavery/diagram-design (=09-12), virgiliojr94/book-to-skill (=09-01), nvidia/auto-ontology (=11-06 via MCP wrapper), Carrington Labs / Nymbus / Bud lending MCPs (=11-08/11-29) — (Tier 2/4)
 2026-12-03 — Lane searches K-12 / agent-governance / Populi / grants: no in-window items (Tier 2)
+
+<!-- 2026-12-04 run -->
+2026-12-04 — Claude Science moves into Claude; standalone app access closing (Dec 2) — no venture fit — claude.com/changelog (Tier 1)
+2026-12-04 — Org controls: Team/Enterprise mobile-app access limits + Microsoft Purview sensitivity-label blocking GA in M365 connector (Dec 2) — admin-only; relevant only if Turner adopts Team/Enterprise (Tier 1)
+2026-12-04 — Claude auto-connect GA (Dec 1) — increment of auto-connect beta (11-19) (Tier 1)
+2026-12-04 — Plugins page to Team plans (Nov 30) — increment of unified Plugins page (11-24) (Tier 1)
+2026-12-04 — Opus 4.8 fast-mode removal effective Nov 30 — increment of 11-06 notice (Tier 1)
+2026-12-04 — Q2 Holdings "embeds Claude Code" (Yahoo, Nov 30) — rehash of Apr 16 Q2 Code launch; banking-platform vendor, not a tool for Hypomone (Tier 2 press)
+2026-12-04 — NEC Claude Code overhaul (BigGo, Dec 4) + Anthropic wellbeing study (Dec 2) — news, not tooling (Tier 1/4)
+2026-12-04 — gorec96/sdd-skills (spec→reviewed code) — increment of spec-driven skills already surfaced (proveit 12-01) (Tier 4)
+2026-12-04 — Small utilities: J2TEAM/claude-plugin-cache-prune, zekariasasaminew/token-diet, allanscofield/llm-wiki, 847850277/shrimp-memory, JonnaMat/claude-skill-self-improve — borderline; no clear venture need (Tier 4)
+2026-12-04 — Off-focus last-24h GitHub: Claude-BugHunter-Lite (red-team), roblox-devkit-ai, wrong-nebula/forma (Blender MCP), browser-pilot, designtaste MCP, HexRaysSA/ida-mcp, hoppscotch-mcp-server, siderolabs/mcp-server, google/skills migrate-to-rust (repo =11-20), daloopa/investing2 (equity research), levychain/openbounce, deeflect/cloudflare-prod-audit — no venture fit (Tier 2/4)
+2026-12-04 — Repeats: mcp-server-dev plugin (=07-13), Skills over MCP coverage (=11-25), Nymbus/Carrington/Bud lending MCPs (=11-08/11-29) (Tier 1/2)
+2026-12-04 — Lane searches K-12 / Populi-FERPA / grants / fintech lending: no in-window items (Tier 2)

@@ -331,3 +331,13 @@ Dedup log across runs. Format: `YYYY-MM-DD — name — source`. Date is the run
 2026-12-01 — DoorDash 98% LLM search cost cut; Visual Guide to Agent Harnesses; rjcorwin team-of-agents; philschmid agent swarms — HN
 2026-12-01 — Adjureee/mcp-bench; Symphony; Pippin; Fleetlayer; exgress/exgress; SessionGraph — GitHub topic search / Show HN
 2026-12-01 — itsthecsguy/ratchet; shifulegend/claude-ready (skills-scout beat); pierridotite/reponebula; xintu1314/screenbench; aziib/gemini-antigravity-game-studios (directories/clones; not picked) — GitHub topic search
+
+2026-12-04 — Claude Managed Agents on Amazon Bedrock (beta Dec 1; AgentCore Runtime/Gateway, EventBridge scheduling, no ZDR/HIPAA) + AWS AI Factories on-prem Claude (unverified) — Unite.AI / StreetInsider / HN / Google News via SerpAPI
+2026-12-04 — Metabase MCP server rebuild: tool-design lessons (24 tools, no delete, query_handle, 403 insufficient_scope, learn/glossary skills) — metabase.com / HN
+2026-12-04 — Salt Labs MCP OAuth one-click account takeovers (open DCR + redirect/CSRF/consent-reuse flaws) — salt.security / HN
+2026-12-04 — Claude Code 2.1.334–336 (claude mcp add --web; /claude-api harness-audit; Interrupt hook; cloud /schedule DST fix; repo .claude/skills in cloud; Admin Console local-MCP block) — CHANGELOG / X via SerpAPI
+2026-12-04 — "Anthropic suspended us in the busiest week" (test-suite traffic flagged as distillation) + GoModel AI gateway (LiteLLM alt) — weli.dev / HN / Show HN
+2026-12-04 — Joint post-quantum crypto statement (Anthropic/OpenAI/Microsoft/Google/Apple); WireGuard v2 PQ; Anthropic finding-logic-bugs research; formal-math invariant subspace counterexample — anthropic.com / Guardian / HN
+2026-12-04 — Dwarkesh "release secret internal models"; trusted-issuer MCP auto-connect (katelyn_lesse); 57% agent fixes not merge-ready (FeiziSoheil); AWS Greenlight (unread); Zocks MCP on AgentExchange — HN / X via SerpAPI / Google News via SerpAPI
+2026-12-04 — svetlovtech/capsa; kasonye/browser-pilot — GitHub search
+2026-12-04 — wrong-nebula/forma (star velocity flag); kiri-agent-extended / orca-community / t3code-extended identical-count fork cluster; rpocket-* family (farming pattern; not picked) — GitHub search

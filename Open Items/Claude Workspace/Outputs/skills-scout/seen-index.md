@@ -757,3 +757,14 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-03 — pgEdge/ai-dba-workbench (Postgres monitoring: MCP server + web UI + collector; ★51) — github.com/pgEdge/ai-dba-workbench (Tier 2/3)
 2026-12-03 — ThomasXin50/skillscout (find/vet/pin-install skills, MCP servers, plugins; ★2) — github.com/ThomasXin50/skillscout (Tier 4)
 2026-12-03 — loverobusta/claude-gatekeeper-plugin (secret/IP placeholder masking before model; ★2) — github.com/loverobusta/claude-gatekeeper-plugin (Tier 4)
+
+<!-- 2026-12-04 run -->
+2026-12-04 — Claude Design moves into Claude; standalone claude.ai/design closes Dec 14 (Dec 1) — claude.com/changelog (Tier 1)
+2026-12-04 — Claude Code 2.1.336 (managed-settings hooks + status line; plugin validate bin/ warning; allowedAdminConsoleOrgUUIDs; Bedrock/GCP/Foundry base URLs; Dec 3) — code.claude.com/docs/en/changelog (Tier 1)
+2026-12-04 — Claude Platform Terraform provider beta (anthropics/anthropic; workspaces, service accounts, federation, Managed Agents; Dec 3) — platform.claude.com/docs/en/release-notes/overview (Tier 1)
+2026-12-04 — Memory controls in testing: per-app memory permissions (Claude Code, read-only) + one-click Markdown ZIP export (Nov 30, unreleased) — testingcatalog.com/anthropic-prepares-new-memory-controls-for-claude/ (Tier 2 watch)
+2026-12-04 — Claude Managed Agents on Amazon Bedrock beta (Dec 1) — claude.com/changelog ; platform.claude.com release notes (Tier 1)
+2026-12-04 — svetlovtech/capsa (encrypted agent memory/KB: Markdown bundles in Postgres+pgvector over MCP; ★45, created Dec 2) — github.com/svetlovtech/capsa (Tier 4)
+2026-12-04 — 846652073ab-eng/agent-event-hooks (agent event middleware: hooks, guardrails, deferred triggers; ★55, created Dec 2; opaque author) — github.com/846652073ab-eng/agent-event-hooks (Tier 4)
+2026-12-04 — andreline/qa-orchestrator (QE plugin: risk, evidence-backed execution, independent audit, traceability; MIT ★2) — github.com/andreline/qa-orchestrator (Tier 4)
+2026-12-04 — Piheros/product-skills (28 PM skills: BRD/PRD, RICE, roadmaps, OKRs, launch; MIT ★2) — github.com/Piheros/product-skills (Tier 4)

@@ -768,3 +768,10 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-04 — 846652073ab-eng/agent-event-hooks (agent event middleware: hooks, guardrails, deferred triggers; ★55, created Dec 2; opaque author) — github.com/846652073ab-eng/agent-event-hooks (Tier 4)
 2026-12-04 — andreline/qa-orchestrator (QE plugin: risk, evidence-backed execution, independent audit, traceability; MIT ★2) — github.com/andreline/qa-orchestrator (Tier 4)
 2026-12-04 — Piheros/product-skills (28 PM skills: BRD/PRD, RICE, roadmaps, OKRs, launch; MIT ★2) — github.com/Piheros/product-skills (Tier 4)
+
+<!-- 2026-12-05 run -->
+2026-12-05 — Claude Code 2.1.337 (/plugin install <git address> one-step; skills "Run in background" + background:false frontmatter; hooks get MCP built_in flag; hook-installed plugins load without reload; /loop double-run fix; Dec 4) — code.claude.com/docs/en/changelog (Tier 1)
+2026-12-05 — File checks for Inference hooks beta (Enterprise; security server allows/denies uploads before storage; Dec 4) — platform.claude.com/docs/en/release-notes/overview (Tier 1)
+2026-12-05 — glassray/good-mcp-server (audit/fix/fresh-agent-test an MCP server; 22-item checklist; MIT ★17) — github.com/glassray/good-mcp-server (Tier 4)
+2026-12-05 — zinggAI/zingg-agentic-entity-resolution (agentic entity resolution skills/plugin on OSS Zingg; AGPL; official org) — github.com/zinggAI/zingg-agentic-entity-resolution (Tier 3)
+2026-12-05 — Lkzam/shipshape (pre-ship review board skill: design/security/co-founder; MIT ★6) — github.com/Lkzam/shipshape (Tier 4)

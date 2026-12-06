@@ -775,3 +775,7 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-05 — glassray/good-mcp-server (audit/fix/fresh-agent-test an MCP server; 22-item checklist; MIT ★17) — github.com/glassray/good-mcp-server (Tier 4)
 2026-12-05 — zinggAI/zingg-agentic-entity-resolution (agentic entity resolution skills/plugin on OSS Zingg; AGPL; official org) — github.com/zinggAI/zingg-agentic-entity-resolution (Tier 3)
 2026-12-05 — Lkzam/shipshape (pre-ship review board skill: design/security/co-founder; MIT ★6) — github.com/Lkzam/shipshape (Tier 4)
+
+<!-- 2026-12-06 run -->
+2026-12-06 — RateAPI MCP server (US credit-union published rates + membership evidence; mcp.rateapi.dev/mcp; free key; operator unnamed) — rateapi.dev (Tier 4)
+2026-12-06 — Open Accountants MCP (accountant-maintained tax/accounting knowledge; openaccountants-mcp on PyPI) — github.com/openaccountants (Tier 2/3)

@@ -1075,3 +1075,12 @@ Format: `YYYY-MM-DD — name — reason — source`.
 2026-12-05 — amikloskovacs/agent-skills-advent (24 skills, one per day in Dec; ★0) — no stars/track record yet; recheck late Dec (Tier 4)
 2026-12-05 — Off-focus last-48h GitHub: Claude-BugHunter-Lite (=12-04), blender-ai-mcp-addon, agent-iphone, ReelFlow, scroll-video, claude-wrapped variants, Wynisco prsecutor, Lighter DEX MCP, Google Ad Manager MCP, EnaibleLabs/weavenest-plugins, zato-coach — no venture fit (Tier 4)
 2026-12-05 — Lane searches K-12 / fintech-lending / Populi-FERPA / grants: no in-window items (Tier 2)
+
+2026-12-06 — No new Tier 1: Claude Code still 2.1.337 (=12-05), Inference-hook file checks (=12-05); nothing dated Dec 5–6 on Releasebot (Tier 1)
+2026-12-06 — nishkarsh-shah/tutorbench (course materials → interactive tutor skill; ★7) — student-facing, not teacher/admin Recess need; same call as visual-study-skill (12-05) (Tier 4)
+2026-12-06 — DARSHAN120806/production-readiness-skill (★5, created Dec 6), suyuhan070406-ops/data2fig (refuses save if a check fails; ★5) — check-gated-output increments of shipshape/proveit; too new/thin (Tier 4)
+2026-12-06 — Krocean/XLHTML-BD (live HTML two-way bound to Excel cells; ★11) — interesting for finance reporting, but Excel-centric and unproven; recheck if it gains traction (Tier 4)
+2026-12-06 — 0xTaoZ/brain-recall (★27), luo0629/agent-history-mcp (★9), atbe/xagent (★8) — memory/handoff/subagent increments; hub already covers handoffs (Tier 4)
+2026-12-06 — Thien-y1502/research-agent-skills, PhoenixPlatanus/ai-research-integrity (academic research/writing skills; ★3–4) — possible fit for accreditation drafting but thin; logged not surfaced (Tier 4)
+2026-12-06 — Off-focus last-48h GitHub: weiyu-vibevideo-skills, blender-film-making, glass-design-skills, Kitful/seo-skills, postack (robotics), clauditor, magpie-moodboard, oheasy, xbox-claude-plugin, context-meter, afk-build, agent-iphone (=12-05), blender-ai-mcp-addon (=12-05), kicad-mcp-pro, xerj (search engine MCP), NVIDIA/skills update (repo seen) — no venture fit (Tier 3/4)
+2026-12-06 — Lane searches K-12 / Populi-FERPA / grants / Aegis governance: no in-window items (Tier 2)

@@ -779,3 +779,9 @@ Format: `YYYY-MM-DD — name — source`.
 <!-- 2026-12-06 run -->
 2026-12-06 — RateAPI MCP server (US credit-union published rates + membership evidence; mcp.rateapi.dev/mcp; free key; operator unnamed) — rateapi.dev (Tier 4)
 2026-12-06 — Open Accountants MCP (accountant-maintained tax/accounting knowledge; openaccountants-mcp on PyPI) — github.com/openaccountants (Tier 2/3)
+
+<!-- 2026-12-07 run -->
+2026-12-07 — Claude-drafted feedback on by default (Claude Code v2.1.238; less often for no-cost mistakes in 2.1.336; drafts at ~/.claude/feedback/drafts/; quiet/off in /config; press Dec 7) — code.claude.com/docs/en/changelog ; notebookcheck.net (Tier 1 feature / Tier 2 press)
+2026-12-07 — Claude web "new look" opt-in beta (Library holds artifacts; Scheduled pin; custom sections; plugins/connectors under Explore; Dec 4) — testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web (Tier 2 watch)
+2026-12-07 — Omni-53 MCP beta (NCUA 5300 + HMDA for 4,500+ CUs, peer percentiles; Pro/Elite only) [backfilled, announced Oct 16] — ffnews.com (Tier 2)
+2026-12-07 — kerlos/cve-monitor (CVE/KEV watch skill: OSV + CISA KEV + NVD; Debian/Ubuntu/Alpine hosts, container images; MIT ★6, created Dec 6) — github.com/kerlos/cve-monitor (Tier 4)

@@ -1084,3 +1084,13 @@ Format: `YYYY-MM-DD — name — reason — source`.
 2026-12-06 — Thien-y1502/research-agent-skills, PhoenixPlatanus/ai-research-integrity (academic research/writing skills; ★3–4) — possible fit for accreditation drafting but thin; logged not surfaced (Tier 4)
 2026-12-06 — Off-focus last-48h GitHub: weiyu-vibevideo-skills, blender-film-making, glass-design-skills, Kitful/seo-skills, postack (robotics), clauditor, magpie-moodboard, oheasy, xbox-claude-plugin, context-meter, afk-build, agent-iphone (=12-05), blender-ai-mcp-addon (=12-05), kicad-mcp-pro, xerj (search engine MCP), NVIDIA/skills update (repo seen) — no venture fit (Tier 3/4)
 2026-12-06 — Lane searches K-12 / Populi-FERPA / grants / Aegis governance: no in-window items (Tier 2)
+
+<!-- 2026-12-07 run -->
+2026-12-07 — Praesidia (praesidia.ai/docs), Infinized control, Gravitee shadow-AI governance — agent/MCP governance + audit-trail vendor pages; useful Aegis pattern references but commercial marketing, not new tooling (Tier 4)
+2026-12-07 — epoko77-ai/context-hygiene (★6), ibrahim-bayer/claude-code-token-optimization-by-tool-call (★7), mortitech/agent-plugins "cockpit" (★12) — token/cache increments; feedback-drafting toggle covers the main cost item today (Tier 4)
+2026-12-07 — ouruocun-dotcom/raw-rag-agent-memory (★10, local RAG memory MCP), hooosberg/SOP.md (★10, procedural-memory spec) — Meridia corpus/RAG-adjacent increments of capsa (12-04); too thin (Tier 4)
+2026-12-07 — reubenamuzu/exam-prep-kit (★5, slides → exam questions) — higher-ed study tool; not K-12/Recess, thin (Tier 4)
+2026-12-07 — Amcrumbs/research-for-me (★10), ans-4175/softeng-principle (★25) — dev-research / staff-engineer review increments (Tier 4)
+2026-12-07 — lenderwiki MCP, Origen Capital developers (mcpservers.org) — lending MCP directory entries with no dates; recheck if they appear in news (Tier 4)
+2026-12-07 — Off-focus last-48h GitHub: DrCintas/quantum-safe, agnogad/ohmyrust, boracomet/ohmyGO, meshmuse, persona-loop, unrender, tiktok-recovery, open-slideshow, glm-image-skills, GeoMeshy, open-computeruse, bd-etax-assistant (Bangladesh), antler, AnywhereAI, chrome-helm, android-remote, localstack-mcp-server (CLAUDE.md update), Postage/Octopost (goose discussions) — no venture fit (Tier 3/4)
+2026-12-07 — Lane searches K-12 / Populi-FERPA / grants / lending MCP press: no in-window items; lending hits (Carrington, Blend, Nymbus, Narmi, Bud) already seen (Tier 2)

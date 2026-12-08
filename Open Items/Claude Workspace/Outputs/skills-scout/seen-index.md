@@ -785,3 +785,10 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-07 — Claude web "new look" opt-in beta (Library holds artifacts; Scheduled pin; custom sections; plugins/connectors under Explore; Dec 4) — testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web (Tier 2 watch)
 2026-12-07 — Omni-53 MCP beta (NCUA 5300 + HMDA for 4,500+ CUs, peer percentiles; Pro/Elite only) [backfilled, announced Oct 16] — ffnews.com (Tier 2)
 2026-12-07 — kerlos/cve-monitor (CVE/KEV watch skill: OSV + CISA KEV + NVD; Debian/Ubuntu/Alpine hosts, container images; MIT ★6, created Dec 6) — github.com/kerlos/cve-monitor (Tier 4)
+
+<!-- 2026-12-08 run -->
+2026-12-08 — Claude Code 2.1.339 (recurring scheduled-task skip/extra-fire fix; /plugin install name@marketplace user-scope + auto-load new plugins; Remote Control asks before default-on + folder picker; auto-mode safety-check ending warning; mods $.model from-prefix; CLAUDE.md import fix; Dec 7) — code.claude.com/docs/en/changelog (Tier 1)
+2026-12-08 — kisasa/populi-mcp (Populi API v2 MCP; read by default, populi_write gated by POPULI_ALLOW_WRITES; v0.4.0, MCP Registry Nov 10) [backfilled] — skills-hub.ai/mcp-servers/io-github-kisasa-populi-mcp ; github.com/kisasa/populi-mcp (Tier 3)
+2026-12-08 — themalmicompany/malm (evals: watch Claude Code/Codex/OpenCode use your CLI or MCP server; ★8, created Dec 6) — github.com/themalmicompany/malm (Tier 4)
+2026-12-08 — Sh0oya/mcp-contract-ci (MCP tools/list contract snapshot tests in CI; ★2, created Dec 7) — github.com/Sh0oya/mcp-contract-ci (Tier 4)
+2026-12-08 — WARNING: fake "MCP Server … Cheat, Trainer, Mod Menu & ESP Overlay" Windows-exe repos with inflated stars (emacs596/docker-k8s-ops-mcp, wheatear3935/aws-terraform-finops-mcp, breakpoint4414/databricks-unity-mcp, openid9729/databricks-snowflake-mcp, SeoyeonSanders/openclaw-mcp-server-mcp) — github.com (Tier 4 hostile)

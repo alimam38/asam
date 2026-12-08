@@ -341,3 +341,13 @@ Dedup log across runs. Format: `YYYY-MM-DD — name — source`. Date is the run
 2026-12-04 — Dwarkesh "release secret internal models"; trusted-issuer MCP auto-connect (katelyn_lesse); 57% agent fixes not merge-ready (FeiziSoheil); AWS Greenlight (unread); Zocks MCP on AgentExchange — HN / X via SerpAPI / Google News via SerpAPI
 2026-12-04 — svetlovtech/capsa; kasonye/browser-pilot — GitHub search
 2026-12-04 — wrong-nebula/forma (star velocity flag); kiri-agent-extended / orca-community / t3code-extended identical-count fork cluster; rpocket-* family (farming pattern; not picked) — GitHub search
+
+2026-12-08 — Claude Code 2.1.337–339 (auto mode client-side safety check ending; -p/SDK is_error exit 1 on unchecked actions; scheduled-task skipped-run fix; worktree deletion fix; Haiku 5.5 on Bedrock/Vertex/Foundry; /plugin install <git>; skill Run in background; hooks built_in flag) — CHANGELOG / Reddit / X via SerpAPI
+2026-12-08 — Claude Code Claude-drafted feedback/bug reports on user tokens, default on — HN / Notebookcheck / dev.to / Google via SerpAPI
+2026-12-08 — openai/mcpfs (MCP servers as read-only FUSE/virtio-fs filesystem; demo) — HN / GitHub
+2026-12-08 — Anthropic + MIT Claude Code social-science RCT (400 researchers; mixed coverage) — anthropic.com / Google News via SerpAPI
+2026-12-08 — LLM UI smells gist (birep) — HN
+2026-12-08 — AWS + Anthropic on-prem Claude confirmed; Mistral Vibe; Reco Anthropic-verified connector; IEEE Spectrum jailbreak story; Measuring capabilities for pacing the frontier — Google News via SerpAPI / HN
+2026-12-08 — MCP Events unsupported in Claude Code 2.1.337 (dani_avila7); skill short-description gating (waldekm) — X via SerpAPI
+2026-12-08 — NVlabs/nanolize; jeremiahvuong/rem; Artem-Kornilov-pro/firebreak — GitHub topic search
+2026-12-08 — liebridunin1973/meshmuse (farming pattern); dominikmaye5/gh-star-audit & moritzfuch1/gh-trending-calc (suspect); RimEgretPeace/google-gemini-ultra (brand-squat) (not picked) — GitHub topic search

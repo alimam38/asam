@@ -792,3 +792,9 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-08 — themalmicompany/malm (evals: watch Claude Code/Codex/OpenCode use your CLI or MCP server; ★8, created Dec 6) — github.com/themalmicompany/malm (Tier 4)
 2026-12-08 — Sh0oya/mcp-contract-ci (MCP tools/list contract snapshot tests in CI; ★2, created Dec 7) — github.com/Sh0oya/mcp-contract-ci (Tier 4)
 2026-12-08 — WARNING: fake "MCP Server … Cheat, Trainer, Mod Menu & ESP Overlay" Windows-exe repos with inflated stars (emacs596/docker-k8s-ops-mcp, wheatear3935/aws-terraform-finops-mcp, breakpoint4414/databricks-unity-mcp, openid9729/databricks-snowflake-mcp, SeoyeonSanders/openclaw-mcp-server-mcp) — github.com (Tier 4 hostile)
+
+<!-- 2026-12-09 run -->
+2026-12-09 — Intuit QuickBooks plugin GA in Claude (Dec 8; beta since late Oct; core bookkeeping: bank feeds, bulk categorization, bills, reconciliation; approve-before-save) + Intuit Accountant Suite in Claude (beta plugin, US) + QuickBooks Free via Claude; old connector renamed "[Retiring] Intuit QuickBooks", sunsets early 2027 — quickbooks.intuit.com/r/product-update/quickbooks-free-in-claude ; Reuters (Tier 1/2)
+2026-12-09 — Claude Code 2.1.340 (lockedEffortLevel managed setting; Vertex Google sign-in; org-plugin install + claude -p transcript warnings; Gateway require_loaded_settings + audit sign-ins/IP/UA; Desktop drops 4 settings e.g. chatTabEnabled on Dec 17; accept-edits asks before mv; Dec 8) — code.claude.com/docs/en/changelog (Tier 1)
+2026-12-09 — Claude Platform Dec 8: workload authorization grants beta (Managed Agents call OAuth MCP as themselves, no stored secret) + Centralized Management GA + single-org Compliance Activity Feed expansion — platform.claude.com/docs/en/release-notes/overview (Tier 1)
+2026-12-09 — Dark Reading: insecure vibe-coded MCP servers (Pluto Security audit; Dec 8–9; body not fetched) — darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem (Tier 2)

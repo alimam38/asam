@@ -1104,3 +1104,12 @@ Format: `YYYY-MM-DD — name — reason — source`.
 2026-12-08 — aiopshwang/deepdive-skill (★3), martinbon39/marts-skills (★7), notinferred/caliper (★4), dicroce/pegboard (★4), williamvoor/claude-crew (★2) — dev-workflow increments, no venture fit (Tier 4)
 2026-12-08 — Off-focus last-48h GitHub: experience-engine-skill, just-add-z, funnel-sales, canada-conference-visa-skill, launch-video-skills, free-model-rotation, weiyu-sfx-cue, ecom-skill, scriptreel, P-Accept, EverythingSearchSkill, gisteren-gehoord, agent-connector, fieldloop, doppelpen, designpro-plus, StudUI-Roblox, mono-flow, moodboard-first, fastsh, pintaste, gemini-local-mcp, agent-edge-bridge, chatterbox/voxcpm TTS MCPs, mcp-filesystem-rs, kimoyo, LockIt, FurryMCP, windbg-vm-mcp, eeg-mcp, awesome-mcp-ukraine — no venture fit (Tier 3/4)
 2026-12-08 — Lane searches K-12 / lending MCP / Aegis governance / grants: no in-window items; hits (Learning Commons, ibl.ai, Nymbus, Blend, Carrington, Bud) already seen (Tier 2)
+
+<!-- 2026-12-09 run -->
+2026-12-09 — coleam00/skills (Cole Medin PIV-loop skills, MIT ★727) — surfaced in last-24h SERP but repo predates window (stored copy Nov 5); dev-workflow increment overlapping installed superpowers/foreman; no venture need (Tier 3)
+2026-12-09 — quemsah/awesome-claude-plugins (top-100 plugin list, updated hourly) — candidate Tier 3 source for skills-scout-sources.md, not an adoptable item (Tier 3)
+2026-12-09 — Lambent occupancy-data MCP (press, Dec 8) and Lumonic portfolio MCP (=Jul 23, now PitchBook Lens) — commercial real-estate occupancy / PE portfolio data; off lanes (Talbot is housing ops, not occupancy sensors) (Tier 2)
+2026-12-09 — candor.money QuickBooks MCP guide, Apideck Agent Toolkit page, withwillow.ai Indeed MCP, bluewillow.ai MCP registry — guides/vendor pages; QBO covered by today's Intuit GA item, Apideck seen 09-20 (Tier 4)
+2026-12-09 — Repeats in last-24h results: Graphify (=09-08), elementalsouls/Claude-BugHunter (=09-22), genspark-ai/genoffice (skip 11-24), mcp-server-dev (=07-13), Unified Plugins page (=11-24), Claude Ship (=11-25) (Tier 1–4)
+2026-12-09 — Off-focus last-24h GitHub: DIYgod/pinky (phone automation MCP), LarisaHaster/Curious-Accomplice (persona skill), guillaumemeyer/watermarks-remover, tigerless-labs (paper skill) — no venture fit (Tier 4)
+2026-12-09 — Lane searches K-12 / lending-CU MCP / Populi-FERPA / grants: no in-window items; lending hits (Nymbus, Bud, Omni-53, Allocore, Wolters Kluwer) already seen (Tier 2)

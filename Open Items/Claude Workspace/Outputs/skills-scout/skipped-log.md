@@ -1113,3 +1113,10 @@ Format: `YYYY-MM-DD — name — reason — source`.
 2026-12-09 — Repeats in last-24h results: Graphify (=09-08), elementalsouls/Claude-BugHunter (=09-22), genspark-ai/genoffice (skip 11-24), mcp-server-dev (=07-13), Unified Plugins page (=11-24), Claude Ship (=11-25) (Tier 1–4)
 2026-12-09 — Off-focus last-24h GitHub: DIYgod/pinky (phone automation MCP), LarisaHaster/Curious-Accomplice (persona skill), guillaumemeyer/watermarks-remover, tigerless-labs (paper skill) — no venture fit (Tier 4)
 2026-12-09 — Lane searches K-12 / lending-CU MCP / Populi-FERPA / grants: no in-window items; lending hits (Nymbus, Bud, Omni-53, Allocore, Wolters Kluwer) already seen (Tier 2)
+\n
+<!-- 2026-12-10 run -->
+2026-12-10 — lipmichal US CFPB HMDA Mortgage Data MCP (free Cloudflare Worker, glama listing) — duplicates integra-core HMDA loaders; reference only — glama.ai/mcp/servers/a4jq5gduj0 (Tier 4)
+2026-12-10 — Repeats in last-24h results: cathrynlavery/diagram-design (=09-12), google/skills (=11-20), mcp-server-dev (=07-13), quemsah/awesome-claude-plugins (skip 12-09), Intuit QuickBooks plugin press (=12-09), Apideck MCP (=09-20), Omni-53/Nymbus/Carrington/LoanPro/Wolters Kluwer lending MCPs (seen/skipped), Claude for Teachers coverage (seen) (Tier 1–4)
+2026-12-10 — Off-focus last-24h news/GitHub: iPacket dealer MCP, athletedata fitness MCP, Smol Launch, qmrkt prediction-market MCP, Viddo AI, Xoxoday, majiayu000/claude-skill-registry churn, Activepieces ClickUp-MCP explainer, github-mcp-server SHA-256 issue — no venture fit (Tier 2–4)
+2026-12-10 — Auth0 MCP Server permissions/scopes doc, Databricks system.ai MCP grants doc, Reviewable agent identities doc — governance reference pages, not adoptable items; Aegis reading only (Tier 2)
+2026-12-10 — Lane searches Populi/FERPA, KSW music-ed, NAS/Postgres MCP: no in-window items (Tier 2)

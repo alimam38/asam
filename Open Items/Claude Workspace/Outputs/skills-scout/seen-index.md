@@ -798,7 +798,7 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-09 — Claude Code 2.1.340 (lockedEffortLevel managed setting; Vertex Google sign-in; org-plugin install + claude -p transcript warnings; Gateway require_loaded_settings + audit sign-ins/IP/UA; Desktop drops 4 settings e.g. chatTabEnabled on Dec 17; accept-edits asks before mv; Dec 8) — code.claude.com/docs/en/changelog (Tier 1)
 2026-12-09 — Claude Platform Dec 8: workload authorization grants beta (Managed Agents call OAuth MCP as themselves, no stored secret) + Centralized Management GA + single-org Compliance Activity Feed expansion — platform.claude.com/docs/en/release-notes/overview (Tier 1)
 2026-12-09 — Dark Reading: insecure vibe-coded MCP servers (Pluto Security audit; Dec 8–9; body not fetched) — darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem (Tier 2)
-\n
+
 <!-- 2026-12-10 run -->
 2026-12-10 — Claude Code 2.1.341 (scheduled tasks no longer run in multiple sessions / stop after restart; org-limited connectors ask every use; sandbox stops reading SSH/cloud logins by default; --callback-port; customHeadersHelper; Dec 9) — code.claude.com/docs/en/changelog (Tier 1)
 2026-12-10 — Claude Platform Dec 9: async tools (Messages API + Managed Agents beta), custom tool permissions auto/always_ask, pause-an-agent (self-hosted), IP-allowlist Admin API beta, Compliance-key connector reads, Purview labels in Activity Feed, Security posture GA, telemetry-destination lock — platform.claude.com/docs/en/release-notes/overview (Tier 1)

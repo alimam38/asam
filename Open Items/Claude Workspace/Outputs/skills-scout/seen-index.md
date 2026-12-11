@@ -808,3 +808,13 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-10 — GrantSights MCP (free, no key; search_grants, get_grant, assess_grant_fit, find_organization, find_funders, get_funder; mcp.grantsights.com/mcp) — grantsights.com/developers (Tier 4)
 2026-12-10 — Sprinto MCP (GRC read/write in Claude/ChatGPT; user-login scoped, admin kill switch, questionnaire approve-before-final; no audit trail stated; Dec 7) — prnewswire.com (Tier 2)
 2026-12-10 — cloudflare/security-audit-skill (defensive source-first audit; isolated hunters + fresh verifiers; findings.json schema-validated; ~22.9k★) [backfilled] — github.com/cloudflare/security-audit-skill (Tier 3)
+
+<!-- 2026-12-11 run -->
+2026-12-11 — Claude Code 2.1.345 (resume failed workflows via p in /workflows; fix subagents in scheduled task getting whole task #115578; MCP skip/too-large fixes; async hook failures visible; auto mode ignores skill/command/agent hook approvals; sandbox.allowManagedExcludedCommandsOnly; /changelog) — code.claude.com/docs/en/changelog (Tier 1)
+2026-12-11 — Claude Duet out of research preview (Pro/Max/Ultra/Team; waitlist dropped, 150+ countries; Dec 10) — claude.com/changelog ; thedefiant.io (Tier 1)
+2026-12-11 — claude-plugins-official security-guidance crypto/post-quantum warnings + live key search in rebased/replaced commits (#7342/#7344/#7348; Dec 9–10) — github.com/anthropics/claude-plugins-official (Tier 1)
+2026-12-11 — Claude apps Dec 10: accept artifact invites with existing Claude account — claude.com/changelog (Tier 1)
+2026-12-11 — Claude Platform Dec 10: Admin API project tags (beta) + Message Batch OTel spans — platform.claude.com/docs/en/release-notes/overview (Tier 1)
+2026-12-11 — Kawuboo/Quiver (stash plugins in vault, gatekeeper skill loads on demand; token-cost dashboard + profiles; MIT ★1, created Dec 10) — github.com/Kawuboo/Quiver (Tier 4)
+2026-12-11 — lou1sxluv2302/trust-the-exit-code (coordinator agent team, 7-layer audit, mistakes-to-checks, review-record Stop hook; MIT ★3, created Dec 10) — github.com/lou1sxluv2302/trust-the-exit-code (Tier 4)
+2026-12-11 — Standards-grounded K-12 lesson tooling for Claude Code (standards MCP + Teacher/Student Edition renderer; grounding outside Claude for Teachers) [backfilled] — glama.ai/mcp/servers/mxwv961a2g (Tier 4)

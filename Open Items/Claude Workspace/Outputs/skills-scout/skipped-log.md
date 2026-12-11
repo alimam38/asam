@@ -1120,3 +1120,14 @@ Format: `YYYY-MM-DD — name — reason — source`.
 2026-12-10 — Off-focus last-24h news/GitHub: iPacket dealer MCP, athletedata fitness MCP, Smol Launch, qmrkt prediction-market MCP, Viddo AI, Xoxoday, majiayu000/claude-skill-registry churn, Activepieces ClickUp-MCP explainer, github-mcp-server SHA-256 issue — no venture fit (Tier 2–4)
 2026-12-10 — Auth0 MCP Server permissions/scopes doc, Databricks system.ai MCP grants doc, Reviewable agent identities doc — governance reference pages, not adoptable items; Aegis reading only (Tier 2)
 2026-12-10 — Lane searches Populi/FERPA, KSW music-ed, NAS/Postgres MCP: no in-window items (Tier 2)
+
+<!-- 2026-12-11 run -->
+2026-12-11 — Horizon3 NodeZero MCP as Anthropic-verified connector (Dec 9) — offensive pentest platform; off lanes — marketscreener.com (Tier 2)
+2026-12-11 — Adobe Dec 10 connector expansion (Meta Muse, Copilot, Claude) — body not fetched; Adobe for creativity connector already installed; surface if Claude-side tools change materially — blog.adobe.com (Tier 2)
+2026-12-11 — claude-plugins-official champion-kit 0.5.1 (question digest, scout output bounds; Dec 10–11) — previously judged outside every lane (11-06) (Tier 1)
+2026-12-11 — Unified Claude CMEK (Dec 9) and Sonnet 4.6 selector removal (Dec 8/17) — enterprise-only / model change, out of category (Tier 1)
+2026-12-11 — Repeats in last-24h news: Explore page, M365 write tools, Purview labels, workload authorization grants, QuickBooks plugin + Accountant Suite, Infobip, Zocks, Reco (all seen) (Tier 1–2)
+2026-12-11 — coopwork-ai/coop-claude-code (teammate-collision warnings), DanishVahora/backend-atlas, SpillwaveSolutions/eval-loop-engineering-plugin (overlaps plugin evals), adrianpartain59/skills, YaelTriana/claudios-lib, Konst4638/enhanced-slides — solo-founder / overlap / off-focus; GitHub new repos since Dec 9 (Tier 4)
+2026-12-11 — bizbooks-pro/bizbooks-pro-mcp and hjcfqn/accounting-ai-connectors — non-QBO books / explainer repo; QBO covered by official Intuit plugin (Tier 4)
+2026-12-11 — districtapi-mcp (PyPI) and ai.edusignal/districts — US district enrollment/finance lookups; Recess is a single-school pilot, low need; revisit for Recess GTM sizing (Tier 4)
+2026-12-11 — Discovery Education "DE Intelligence Platform" MCP (roadmap: release Apr 30, 2026) — off-window roadmap page, availability unverified; K-12 resource library candidate for Recess (Tier 2)

@@ -351,3 +351,12 @@ Dedup log across runs. Format: `YYYY-MM-DD — name — source`. Date is the run
 2026-12-08 — MCP Events unsupported in Claude Code 2.1.337 (dani_avila7); skill short-description gating (waldekm) — X via SerpAPI
 2026-12-08 — NVlabs/nanolize; jeremiahvuong/rem; Artem-Kornilov-pro/firebreak — GitHub topic search
 2026-12-08 — liebridunin1973/meshmuse (farming pattern); dominikmaye5/gh-star-audit & moritzfuch1/gh-trending-calc (suspect); RimEgretPeace/google-gemini-ultra (brand-squat) (not picked) — GitHub topic search
+
+2026-12-11 — Claude Explore (artifacts gallery: company page + public page, Make your own copies carry saved data; beta Dec 9) — claude.com / HN / ai-tldr
+2026-12-11 — IntentBench (Writer): Claude Opus 5.5 / Fable 5.2 silently override instructions in business text (42.8% / 29.7%) — The Register / HN
+2026-12-11 — Claude Code 2.1.340–345 (scheduled-task duplicate-session fix + startup retry; sandbox hides saved SSH/cloud logins by default; -p stops on account switch; MCP --callback-port; Entra ID /login; /workflows resume) — CHANGELOG
+2026-12-11 — Workload Authorization Grant (WAG; OAuth IETF draft; Claude Tag public beta, Managed Agents private beta; Datadog/PostHog MCP) — Help Net Security / Google News via SerpAPI / runtimewire
+2026-12-11 — warpdotdev/open-factory-spec (v0.1, MIT, declarative agent factory) — GitHub topic search
+2026-12-11 — GitHub Copilot Fusion GA; Google Gemini Agent plugins (MCP + vendor skills; uses OpenAI/Anthropic models per Axios); AUP cryptanalysis prohibition; klabbet local-LLM post; Red Hat AI 3.6 / Keeper Developer Center / Airia MCP — HN / Google News via SerpAPI
+2026-12-11 — Dexter-1 0.8B + Pirog17000/dexter-windows; browser-use/ui-harness; erkamyaman/sleepytoken (unvetted); modelcontextprotocol/ext-events activity — HN / GitHub topic search
+2026-12-11 — 116-star/0-fork TanStack/AI-SDK repackage cluster (MayorBurst81, PatrolNinjaVelocity, Manevoappraise, NavyAccountant, raingracklegive, QuarkLocksmithDetect) (farming pattern; not picked) — GitHub topic search

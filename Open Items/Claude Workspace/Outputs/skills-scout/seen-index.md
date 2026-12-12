@@ -818,3 +818,16 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-11 — Kawuboo/Quiver (stash plugins in vault, gatekeeper skill loads on demand; token-cost dashboard + profiles; MIT ★1, created Dec 10) — github.com/Kawuboo/Quiver (Tier 4)
 2026-12-11 — lou1sxluv2302/trust-the-exit-code (coordinator agent team, 7-layer audit, mistakes-to-checks, review-record Stop hook; MIT ★3, created Dec 10) — github.com/lou1sxluv2302/trust-the-exit-code (Tier 4)
 2026-12-11 — Standards-grounded K-12 lesson tooling for Claude Code (standards MCP + Teacher/Student Edition renderer; grounding outside Claude for Teachers) [backfilled] — glama.ai/mcp/servers/mxwv961a2g (Tier 4)
+
+<!-- 2026-12-12 run -->
+2026-12-12 — Dispatch in Claude Cowork retired (save data from Claude Desktop for a limited time; Dec 11) — claude.com/changelog (Tier 1)
+2026-12-12 — "Unhobbling Agent Harnesses" playbook (strip redundant verification, emphasis markers, process prompts; /doctor prompt-audit; CC system prompt cut >80%; Dec 10) — claude.dev/blog/unhobbling-agent-harnesses ; infoq.com (Tier 1)
+2026-12-12 — Political economy of multi-agent governance + anthropics/multi-agent-political-economy (5 collective failures; rules + named owners best; Apache-2.0 ★53; Dec 9) — anthropic.com/research/multi-agent-governance (Tier 1)
+2026-12-12 — Claude Code 2.1.346 (claude -p exit 1 on skill prompt build failure; background MCP results >50k chars to file; claude mcp get redacts secrets; auto mode checks hook-script edits; plugin uninstall leftover-secret warning; >10-min timeout fix; Dec 11) — code.claude.com/docs/en/changelog (Tier 1)
+2026-12-12 — modelcontextprotocol/servers fetch fix GHSA-hv7x-73r7-c6pf + release v2.8.0 / Python CalVer 2026.12.11 (Dec 11) — github.com/modelcontextprotocol/servers (Tier 1/2)
+2026-12-12 — claude-plugins-official security-guidance 2.0.25 (crypto warnings Java/Kotlin/C#/Ruby/PHP + scripts/config; SSH host keys, unsigned Rust JWTs; cheaper second pass; #7345–#7356; Dec 11) — github.com/anthropics/claude-plugins-official (Tier 1)
+2026-12-12 — AnarchyzR/dont-forget-update (plugin/skill/MCP update watch + diff audit before accept; MIT ★1, created Dec 12) — github.com/AnarchyzR/dont-forget-update (Tier 4)
+2026-12-12 — cudababy-dev/mcp-token-audit (MCP tool-definition token overhead + monthly burn CLI; MIT ★2, created Dec 11) — github.com/cudababy-dev/mcp-token-audit (Tier 4)
+2026-12-12 — JadElayan/warroom-ai (shared decisions/owners/blockers across teammates' agents; MIT ★1, created Dec 11) — github.com/JadElayan/warroom-ai (Tier 4)
+2026-12-12 — vtmade/tabwright (survey cross-tabs: Claude plans, local Python computes; Claude Code + Cowork plugin; Apache-2.0 ★1, created Dec 11) — github.com/vtmade/tabwright (Tier 4)
+2026-12-12 — GR3V3N/cert-study-kit (certification study kit from public exam blueprint: guide, audiobook, practice questions; MIT ★2, created Dec 11) — github.com/GR3V3N/cert-study-kit (Tier 4)

@@ -1131,3 +1131,13 @@ Format: `YYYY-MM-DD — name — reason — source`.
 2026-12-11 — bizbooks-pro/bizbooks-pro-mcp and hjcfqn/accounting-ai-connectors — non-QBO books / explainer repo; QBO covered by official Intuit plugin (Tier 4)
 2026-12-11 — districtapi-mcp (PyPI) and ai.edusignal/districts — US district enrollment/finance lookups; Recess is a single-school pilot, low need; revisit for Recess GTM sizing (Tier 4)
 2026-12-11 — Discovery Education "DE Intelligence Platform" MCP (roadmap: release Apr 30, 2026) — off-window roadmap page, availability unverified; K-12 resource library candidate for Recess (Tier 2)
+
+<!-- 2026-12-12 run -->
+2026-12-12 — Compliance API can delete new-projects-experience projects incl. remote sessions (Dec 11) and status page uptime now per-request per model class (Dec 11) — enterprise admin / ops info, no build action — platform.claude.com release notes ; claude.com/changelog (Tier 1)
+2026-12-12 — Belvo Analytics MCP (open-finance credit analytics; Dec 10) — LatAm-only data; Hypomone is US/Atlanta — revisit only if Belvo adds US coverage — ffnews.com (Tier 2)
+2026-12-12 — LedgerMCP (hosted double-entry bookkeeping MCP, 79 tools; undated) — QBO is the books of record for Turner; official Intuit MCP already in use — mcpservers.org (Tier 4)
+2026-12-12 — Anthropic news, no tooling: cryptanalysis usage-policy ban (Dec 8), risk-report updates (Dec 11), "Model 7" coverage, dwarf-planet research, Rivian integration, CFTC sole-source, Bun AOT speed-up — news, not skills/connectors (Tier 1–2)
+2026-12-12 — HLY-0601/mcpscope, qinmanjiang1/agent-plugin-inventory — MCP/plugin inventory tools; overlaps mcp-token-audit + dont-forget-update surfaced today (Tier 4)
+2026-12-12 — StaryMu/Seamem-Plugin, itechmeat/open-second-brain, HimanshuBhoir/bearings, Lum1104/fresh-context, oraragon/TPO_Harness — memory/context/harness increments; hub already covers handoff + memory (Tier 4)
+2026-12-12 — Off-focus new repos (Dec 11–12): priyankavergadia/fde-cookbook, vibeeval/deslop, glostars-net/rnd-report, luminpdf/what-if-explorer, jakezward/seo-audit-skill, korelex/api-key-leak-check, ChatCut-Inc/agent-plugin, oxylabs/web-api-skills, mirmueezakhtar/skill-linter, ccorniuk/skill-lint — no venture fit or lane already covered (Tier 3–4)
+2026-12-12 — Repeats in last-24h results: alibaba/open-code-review (=08-27), quemsah/awesome-claude-plugins, Apideck MCP (=09-20), Claude Duet + Explore page (=12-10/11) (Tier 1–4)

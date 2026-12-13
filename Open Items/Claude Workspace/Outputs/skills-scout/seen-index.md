@@ -831,3 +831,10 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-12 — JadElayan/warroom-ai (shared decisions/owners/blockers across teammates' agents; MIT ★1, created Dec 11) — github.com/JadElayan/warroom-ai (Tier 4)
 2026-12-12 — vtmade/tabwright (survey cross-tabs: Claude plans, local Python computes; Claude Code + Cowork plugin; Apache-2.0 ★1, created Dec 11) — github.com/vtmade/tabwright (Tier 4)
 2026-12-12 — GR3V3N/cert-study-kit (certification study kit from public exam blueprint: guide, audiobook, practice questions; MIT ★2, created Dec 11) — github.com/GR3V3N/cert-study-kit (Tier 4)
+
+<!-- 2026-12-13 run -->
+2026-12-13 — google/elephant-goldfish-model (EGM: elephant drafts spec, zero-context goldfish subagents review; Claude Code/Codex/Antigravity + Cowork notes; Apache-2.0 ~27k★; not officially supported Google product) [backfilled] — github.com/google/elephant-goldfish-model (Tier 2/3)
+2026-12-13 — Sigma plugin in Claude Marketplace (Sigma MCP server + Sigma-maintained skills; governed semantic layer, permissions enforced; Send to Sigma; sigma-agent-skills Apache-2.0; ~Dec 12) — claude.com/marketplace/plugins/sigma ; sigmacomputing.com/blog/sigma-plugin-claude (Tier 2)
+2026-12-13 — Google guide: securing remote MCP servers with per-user OAuth 2.0 + PKCE (5 options compared; static keys break per-user permissions/audit; Cloud Run sample; ~Dec 12) — discuss.google.dev/t/how-to-secure-remote-mcp-servers-on-cloud-run-with-oauth-2-0-pkce/419309 (Tier 2)
+2026-12-13 — filedcom/opentax (open-source US federal tax engine, single-binary CLI for agents; AGPL-3.0 ★149) — github.com/filedcom/opentax (Tier 4)
+2026-12-13 — Adobe expands AI-assistant connectors incl. Claude (Dec 10; details unread) — blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors (Tier 2)

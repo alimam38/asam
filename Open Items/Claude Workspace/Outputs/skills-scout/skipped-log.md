@@ -1141,3 +1141,11 @@ Format: `YYYY-MM-DD — name — reason — source`.
 2026-12-12 — StaryMu/Seamem-Plugin, itechmeat/open-second-brain, HimanshuBhoir/bearings, Lum1104/fresh-context, oraragon/TPO_Harness — memory/context/harness increments; hub already covers handoff + memory (Tier 4)
 2026-12-12 — Off-focus new repos (Dec 11–12): priyankavergadia/fde-cookbook, vibeeval/deslop, glostars-net/rnd-report, luminpdf/what-if-explorer, jakezward/seo-audit-skill, korelex/api-key-leak-check, ChatCut-Inc/agent-plugin, oxylabs/web-api-skills, mirmueezakhtar/skill-linter, ccorniuk/skill-lint — no venture fit or lane already covered (Tier 3–4)
 2026-12-12 — Repeats in last-24h results: alibaba/open-code-review (=08-27), quemsah/awesome-claude-plugins, Apideck MCP (=09-20), Claude Duet + Explore page (=12-10/11) (Tier 1–4)
+
+<!-- 2026-12-13 run -->
+2026-12-13 — jgravelle/jcodemunch-mcp (symbol-level code retrieval MCP, ★2.9k, license NOASSERTION; created Feb) — dev token-saving tool, no venture fit; license unclear — github.com/jgravelle/jcodemunch-mcp (Tier 3/4)
+2026-12-13 — unblocked/repo-rules-agent (extract/index AI coding rules files; MIT ★79) — lane covered (pliablepixels/gap-trap, hub CLAUDE.md work) — github.com/unblocked/repo-rules-agent (Tier 4)
+2026-12-13 — ClawGuard (awesome-claude-code #3980), cc-audit, ecc-agentshield, dotclaude-security, asaguard, clauditor — Claude config/skill security auditors; increment over security-audit-skill + plugins-official security-guidance already surfaced; revisit only if hub .env hygiene needs a scanner (Tier 3–4)
+2026-12-13 — Quantus Cloud plugin/MCP (#3991), Matcha browser skill+MCP (#3974; closed-source browser), apify-mcp-server issue #2037, ruflo issue #5375 — off-focus / issue threads, not releases (Tier 4)
+2026-12-13 — Composio QuickBooks-to-Claude page, send.co "Top 100 Claude Connectors", activepieces Pinterest MCP, Google Agent Retrieval MCP, Vanta AI-inventory post — explainer/listicle/off-lane; QBO covered by official Intuit plugin (Tier 2–4)
+2026-12-13 — Repeats in news results: QuickBooks plugin (12-08), Claude Duet rollout (12-10/11), Skills over MCP (11-24), workload authorization grants (12-09), cryptanalysis ban (12-12), Horizon3/Zocks/Infobip/Reco (seen), Unhobbling playbook (12-12), openaccountants (12-06), nCino Mortgage MCP (08-22), ibl.ai higher-ed MCP guide (06-22) (Tier 1–4)

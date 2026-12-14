@@ -838,3 +838,12 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-13 — Google guide: securing remote MCP servers with per-user OAuth 2.0 + PKCE (5 options compared; static keys break per-user permissions/audit; Cloud Run sample; ~Dec 12) — discuss.google.dev/t/how-to-secure-remote-mcp-servers-on-cloud-run-with-oauth-2-0-pkce/419309 (Tier 2)
 2026-12-13 — filedcom/opentax (open-source US federal tax engine, single-binary CLI for agents; AGPL-3.0 ★149) — github.com/filedcom/opentax (Tier 4)
 2026-12-13 — Adobe expands AI-assistant connectors incl. Claude (Dec 10; details unread) — blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors (Tier 2)
+
+<!-- 2026-12-14 run -->
+2026-12-14 — FlyinSteve/holdpane (Claude Code mod: hold risky Bash/PowerShell, read-only blast-radius preview, Cancel default; based on Anthropic Blast Radius sample; Apache-2.0 ★2; acc #4010) — github.com/FlyinSteve/holdpane (Tier 4)
+2026-12-14 — BobWithHuman/withhuman-core (fail-closed runtime guard; traces each tool call to cause, blocks indirect prompt injection; hooks + managed-settings.d; Docker Compose; MIT ★21; acc #3992) — github.com/BobWithHuman/withhuman-core (Tier 4)
+2026-12-14 — boxdawn/guard (pre-command file snapshot + /undo; PreToolUse deny/ask on destructive commands; multi-agent CLI; Apache-2.0 ★3; acc #4020) — github.com/boxdawn/guard (Tier 4)
+2026-12-14 — RheinSyntax/account-inventory (plugin: Markdown inventory of accounts/API keys/servers per project without secret values; repo scanner, removal checklists; acc #3996) — github.com/RheinSyntax/account-inventory (Tier 4)
+2026-12-14 — louis8408/skill-check (stale-skill warning via SKILL.md metadata.source/version vs upstream; Apache-2.0 ★0; acc #4006) — github.com/louis8408/skill-check (Tier 4)
+2026-12-14 — Gant-Street/rastrata (open-source double-entry accounting; Claude Code skills + local SQLite MCP + Go CLI; Lean 4-proved ledger math; AGPL-3.0 ★1; acc #4015) — github.com/Gant-Street/rastrata (Tier 4)
+2026-12-14 — papermark/skills (official Papermark plugins/skills: virtual data rooms + secure doc sharing for Claude Code/Codex/Cursor/Gemini CLI; MIT ★3; pushed Dec 13) — github.com/papermark/skills (Tier 2/3)

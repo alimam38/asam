@@ -847,3 +847,15 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-14 — louis8408/skill-check (stale-skill warning via SKILL.md metadata.source/version vs upstream; Apache-2.0 ★0; acc #4006) — github.com/louis8408/skill-check (Tier 4)
 2026-12-14 — Gant-Street/rastrata (open-source double-entry accounting; Claude Code skills + local SQLite MCP + Go CLI; Lean 4-proved ledger math; AGPL-3.0 ★1; acc #4015) — github.com/Gant-Street/rastrata (Tier 4)
 2026-12-14 — papermark/skills (official Papermark plugins/skills: virtual data rooms + secure doc sharing for Claude Code/Codex/Cursor/Gemini CLI; MIT ★3; pushed Dec 13) — github.com/papermark/skills (Tier 2/3)
+
+<!-- 2026-12-15 run -->
+2026-12-15 — Claude Code 2.1.347 ($N one digit / $ARGUMENTS[10], prices like $20 no longer overwritten; MEMORY.md overwrite fix; CLAUDE_ENV_FILE dup fix; enabledPlugins + claude -p plugin loading; rm-home guard; auto-mode allow prompt; /eval-builder beta; MCP tasks in forks/subagents) + Agent SDK Python v0.2.194 (Dec 14) — code.claude.com/docs/en/changelog (Tier 1)
+2026-12-15 — Claude Design built into Claude; claude.ai/design closed Dec 14 (move/download old projects; old chats/comments unreadable) — claude.com/changelog/claude-design-built-into-claude (Tier 1)
+2026-12-15 — Plugins API GA for Claude Enterprise (no ce-plugins-2026-09-01 header; content_scan.reason underscores vs hyphens; Dec 14) — claude.com/changelog/plugins-api-is-generally-available (Tier 1)
+2026-12-15 — Claude app Dec 13–14: move chats into projects (beta Pro/Max/Ultra), Home Screen widget (beta), VS Code terminal questions (Dec 13), "Also shipped Dec 7–11" (undo cleared chat, /workflows resume with p, sandbox-exclusion lock, 3P Always-allow + live-artifacts off) — claude.com/changelog (Tier 1)
+2026-12-15 — claude-plugins-official security-guidance 2.0.26 (#7357/#7362/#7372/#7373) + mcp-tunnels plugin preview wording removed (#7361; docs still research preview) (Dec 14) — github.com/anthropics/claude-plugins-official (Tier 1)
+2026-12-15 — Clema MCP (higher-ed IR requests + IPEDS/College Scorecard SQL; mcp.clema.ai/mcp OAuth; official MCP Registry) [backfilled] — clema.ai/higher-ed-co-pilot (Tier 2/4)
+2026-12-15 — Anthropic signed AFT/UFT AI Safety and Privacy Standard for Schools (Nov 10; binds existing district contracts; no training/sale/ads, school-set retention, audits, no companions/engagement features) [backfilled; reported Dec 14] — aft.org/news/your-students-say-they-have-ai-friend-what-do-you-do (Tier 2)
+2026-12-15 — Katta041/asitis-agent-tools (AsItIs: read-only linter for CLAUDE.md/AGENTS.md/SKILL.md loading, rejected frontmatter, hidden instructions; MIT ★4; acc #4055) — github.com/Katta041/asitis-agent-tools (Tier 4)
+2026-12-15 — kaamura-ai/bylines (replay session transcripts to verify code was produced in-session; MIT ★1; acc #4045) — github.com/kaamura-ai/bylines (Tier 4)
+2026-12-15 — SimplibotAI/mario-plugin (Mario Radar: dependency/service breach alerts + fix skill + GitHub Action; MIT ★6; acc #4037) — github.com/SimplibotAI/mario-plugin (Tier 4)

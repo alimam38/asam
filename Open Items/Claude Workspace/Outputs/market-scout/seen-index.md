@@ -360,3 +360,11 @@ Dedup log across runs. Format: `YYYY-MM-DD — name — source`. Date is the run
 2026-12-11 — GitHub Copilot Fusion GA; Google Gemini Agent plugins (MCP + vendor skills; uses OpenAI/Anthropic models per Axios); AUP cryptanalysis prohibition; klabbet local-LLM post; Red Hat AI 3.6 / Keeper Developer Center / Airia MCP — HN / Google News via SerpAPI
 2026-12-11 — Dexter-1 0.8B + Pirog17000/dexter-windows; browser-use/ui-harness; erkamyaman/sleepytoken (unvetted); modelcontextprotocol/ext-events activity — HN / GitHub topic search
 2026-12-11 — 116-star/0-fork TanStack/AI-SDK repackage cluster (MayorBurst81, PatrolNinjaVelocity, Manevoappraise, NavyAccountant, raingracklegive, QuarkLocksmithDetect) (farming pattern; not picked) — GitHub topic search
+
+2026-12-15 — AI Hulud worm (agent config files .claude/settings.json etc.; GitHub-token spread) + zotero-mcp-server 0.18.1 hijack (PyPI/GHCR dropper) + JFrog MCP tool-description poisoning — air.security / HN / The Hacker News / X via SerpAPI
+2026-12-15 — Anthropic Institute "Evidence from scaling agents" (43K concurrent agents vs ~5,300 staff; ~1/3 tokens on checks) — anthropic.com / Google News via SerpAPI
+2026-12-15 — Claude async tools (Messages API GA Dec 9; Managed Agents beta) — claude.com / Tech Times via SerpAPI
+2026-12-15 — Claude Code 2.1.346–347 (/eval-builder; auto-mode allow prompt; MCP tasks in subagents/cloud; MCP skills on clouds; >50K MCP results to file; hook-script edit checks) — releases / X via SerpAPI / DevelopersIO
+2026-12-15 — browser-use/factory; yoanbernabeu/agentic-squad (software-factory kits) + Ask HN "why doesn't Anthropic ship a software factory" — GitHub topic search / HN
+2026-12-15 — Claude Duet GA (Dec 10); Managed Agents Bedrock preview blog; TRACE Act HN debate; dbForge 2026.3 Postgres MCP; Nubank MCP; LMAX MCP; gradiated/grad; sunnyhuihui/jarvis; Claude Ultra pricing HN (unverified) — Google News via SerpAPI / HN / GitHub search
+2026-12-15 — A7s-AI/a7s-builder (velocity flag); xsser/agx (quota-bypass); InstantCore-Store/instantcore-mcp; GPT-6.3 Astra benchmark (not picked) — GitHub search / HN

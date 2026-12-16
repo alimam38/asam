@@ -859,3 +859,18 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-15 — Katta041/asitis-agent-tools (AsItIs: read-only linter for CLAUDE.md/AGENTS.md/SKILL.md loading, rejected frontmatter, hidden instructions; MIT ★4; acc #4055) — github.com/Katta041/asitis-agent-tools (Tier 4)
 2026-12-15 — kaamura-ai/bylines (replay session transcripts to verify code was produced in-session; MIT ★1; acc #4045) — github.com/kaamura-ai/bylines (Tier 4)
 2026-12-15 — SimplibotAI/mario-plugin (Mario Radar: dependency/service breach alerts + fix skill + GitHub Action; MIT ★6; acc #4037) — github.com/SimplibotAI/mario-plugin (Tier 4)
+
+<!-- 2026-12-16 run -->
+2026-12-16 — Old Intuit QuickBooks connector leaves Claude Marketplace Dec 22, 2026, stops Jan 2027 (migrate to Intuit QuickBooks plugin; QuickBooks Labs (Beta) page: keep only one connected) [date increment on 12-09] — claude.com/changelog/bringing-quickbooks-financial-platform-into-claude ; claude.com/connectors/intuit-quickbooks-labs (Tier 1)
+2026-12-16 — SSH sessions in Claude Desktop GA (Code tab → Add SSH connection; Linux/macOS/Windows remote; Pro–Enterprise; Dec 15) — claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available (Tier 1)
+2026-12-16 — MCP events beta in Claude Code (CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1, v2.1.345+, local terminal, Pro/Max/Ultra; Dec 15) — claude.com/changelog/mcp-event-subscriptions-in-claude-code (Tier 1)
+2026-12-16 — Claude Code 2.1.348 (UserPromptSubmit hooks get attachments; claude -p restores damaged ~/.claude.json; HTTP MCP tools-after-drop fix; auto-mode over-block fixes) + Agent SDK Python bundles 2.1.348 (Dec 15) — github.com/anthropics/claude-code CHANGELOG.md (Tier 1)
+2026-12-16 — "Evidence from scaling agents at Anthropic" (Anthropic Institute; traceable agent identity, default-deny egress, data compartments, human-owner approval batching, peer review; no code; Dec 15) — anthropic.com/institute/scaling-agents (Tier 1)
+2026-12-16 — Voice conversations in Claude Code (beta, web + desktop, Pro/Max/Ultra/Team; Dec 15) — claude.com/changelog/voice-conversations-in-claude-code (Tier 1)
+2026-12-16 — claude-plugins-official security-guidance 2.0.27 (#7369/#7374/#7375/#7376; Dec 15) — github.com/anthropics/claude-plugins-official (Tier 1)
+2026-12-16 — sbanthia92/second-read (claim fact-check w/ citations + counter-argument + close-match flag; plugin + MCP; MIT ★3; acc #4082) — github.com/sbanthia92/second-read (Tier 4)
+2026-12-16 — alcyonecraft/academic-agent-starter (Crossref/OpenAlex DOI + retraction audit, De-AI prose lint, rebuttal ledgers; MIT ★0; acc #4090) — github.com/alcyonecraft/academic-agent-starter (Tier 4)
+2026-12-16 — arc-open-governance/arc-examiner-kit (offline agent claim/patch/receipt verification, T1–T6 + A1–A4 suites; Apache-2.0/MIT-0 ★1; acc #4095) — github.com/arc-open-governance/arc-examiner-kit (Tier 4)
+2026-12-16 — flagrix-io/flagrix-cli (pre-clone malware/auto-run scan; PreToolUse clone gate + local MCP; MIT ★2; acc #4067) — github.com/flagrix-io/flagrix-cli (Tier 4)
+2026-12-16 — cgxopen/AgentEd (visual CLAUDE.md/SKILL.md editor, frontmatter, token estimate, link check; MIT ★22; acc #4093) — github.com/cgxopen/AgentEd (Tier 4)
+2026-12-16 — chordpli/asis-tobe (PR → AS-IS/TO-BE HTML page with rollback order, cited file:line verification; MIT ★1; acc #4083) — github.com/chordpli/asis-tobe (Tier 4)

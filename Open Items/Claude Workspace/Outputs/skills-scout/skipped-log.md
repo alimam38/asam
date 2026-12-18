@@ -1197,3 +1197,18 @@ Format: `YYYY-MM-DD — name — reason — source`.
 2026-12-17 — News noise: "Fable Next" routing reports (Dec 16), ICF Claude Partner Network select partner, Claude Code best-practices recap articles, Cursor setup guides — nothing to adopt (Tier 2/4)
 2026-12-17 — Off-focus submissions: 8B AI Website Builder (#4099), Yuanxing (#4100), AdLoop (#4101), The AI Panel (#4102), ashare-skills (#4103), BoxZ Office (#4104), QuotaView (#4105), DevBeacon (#4106), Antipode (#4107), svg-logo-maker (#4109), CADground (#4111), Carthagent (#4113), Style Mix (#4116), genjutsu (#4117), oh-my-ouroboros (#4119), ForceLookupAI (#4120), Cherry Blossom PCB (#4121), Claude Code Usage (#4124); microsoft/apm #6823 (Tier 4)
 2026-12-17 — Repeats in lane searches: Claude for Teachers launches (Jul/Aug), Nymbus, Blend Autopilot, Carrington, Bud, Belvo, LoanPro, Wolters Kluwer, Apideck, Composio QBO, google/skills, cathrynlavery/diagram-design, majiayu000 skill registry (all seen/skipped) (Tier 1–4)
+
+<!-- 2026-12-18 run -->
+2026-12-18 — Box expanded Claude plugin (Dec 17: MCP file transfers, prebuilt legal/life-sciences/financial skills, permission-scoped access) — Ali's content store is Dropbox, not Box; the underlying connector file transfers were already covered in the Dec 16 changelog skip (Tier 2/4 press)
+2026-12-18 — SimplibotAI/mario-plugin resubmitted as awesome-claude-code #4129 — already seen 12-15 (Tier 4)
+2026-12-18 — quod-lang/quodlang (#4125; Z3-proved function contracts compiled to Python/C#/Rust; Apache-2.0 ★0) — formal-verification dev tooling outside current builds; revisit if Hypomone ledger logic needs proved invariants (Tier 4)
+2026-12-18 — TheRealSnouk/brainstack-templates (#4132; NOW.md/decision-log brain folder) — Baton/handoff/memory stack covers this (Tier 4)
+2026-12-18 — wjgoarxiv/wjgoarxiv-skills (#4128/#4130; pptx/docx/xlsx/diagram file-making skills with render QA) — overlaps Anthropic file skills + Brightdeck (Tier 4)
+2026-12-18 — IvanRublev/qa-signoff (#4138; Playwright QA sign-off) and nortiqtools/claude-skills Dependency Upgrade (#4140) — dev-workflow increments; revisit when Plumbline/Gammon web app has a test suite (Tier 4)
+2026-12-18 — Off-focus submissions: Black Hole Theme (#4127), AppScend iOS review (#4131), Zeroshot (#4134), EndlessMind (#4137), HitPay APAC payments (#4141), EdgeOne Makers Tools (#4142) (Tier 4)
+2026-12-18 — modelcontextprotocol/registry v1.8.35/v1.8.36 moderation preview, hosted-endpoint verification (#2017), package availability/integrity preview across six ecosystems + coverage dashboard (#2019/#2021); MCP Swift SDK Tier 1 blog (#3663, seen 12-17) — registry/docs increments (Tier 1/2)
+2026-12-18 — News, off-lane: Anthropic up-to-$100M biology "conjectures" research grants (Dec 17, science only); vendor MCP launches Mailazy, CloudFiles, PrusaSlicer 3.0, Metricool, Qapita cap-table, Decagon, JasperX, LexBlog, Runway games; Merge "best Claude connectors" listicle (Tier 2/4)
+2026-12-18 — ACUA "State of AI Readiness in Higher Education Internal Audit" (Dec 17) — Turner/Plumbline context reading, no installable artifact (Tier 4)
+2026-12-18 — TechCabal "Claude Code skills for fintech apps in Africa" (Dec 18) — page not verified; African payment rails off-lane for Hypomone (Tier 4)
+2026-12-18 — GitHub lane search: AmmarMSalim/Guided-Tutor (adult one-question-at-a-time self-tutor, ★0; not K-12 teacher-facing), Placester real-estate plugin, other new MCP repos off-focus (Tier 4)
+2026-12-18 — Repeats in last-24h results: alexei-led/claude-router, coleam00/skills, mohitagw15856/pm-claude-skills, majiayu000 skill registry, newrelic/claude-code-plugin, Claude for Teachers (Jul/Aug), Salesforce in Claude (all seen/skipped) (Tier 1–4)

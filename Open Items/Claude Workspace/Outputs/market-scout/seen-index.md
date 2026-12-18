@@ -368,3 +368,13 @@ Dedup log across runs. Format: `YYYY-MM-DD — name — source`. Date is the run
 2026-12-15 — browser-use/factory; yoanbernabeu/agentic-squad (software-factory kits) + Ask HN "why doesn't Anthropic ship a software factory" — GitHub topic search / HN
 2026-12-15 — Claude Duet GA (Dec 10); Managed Agents Bedrock preview blog; TRACE Act HN debate; dbForge 2026.3 Postgres MCP; Nubank MCP; LMAX MCP; gradiated/grad; sunnyhuihui/jarvis; Claude Ultra pricing HN (unverified) — Google News via SerpAPI / HN / GitHub search
 2026-12-15 — A7s-AI/a7s-builder (velocity flag); xsser/agx (quota-bypass); InstantCore-Store/instantcore-mcp; GPT-6.3 Astra benchmark (not picked) — GitHub search / HN
+
+2026-12-18 — MCP Events beta in Claude Code (CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1, v2.1.345+/2.1.349; SEP-3415 poll/push/webhook; TanStack AI webhook impl) — claude.com changelog / modelcontextprotocol.io / ai-tldr
+2026-12-18 — Claude Code 2.1.348–352 (per-parameter MCP deny/ask rules; workflow agents resume after limit reset; connector-action repeat fix; pluginRedirects; OTEL_LOG_TOOL_NAMES; 64 subagents; Claude Platform docs plugin; desktop answers mid-task; voice) — CHANGELOG / X via SerpAPI
+2026-12-18 — OpenAI Skydive (Dec 14; real-time Mac computer use, GPT-6.1 Terra, ~2 vs ~11 min OSWorld 2.1, vendor claim) + clones Mars-CRM-Agent/OpenSkydive (MCP), lymvista/DeskDive, EschatiaLabs/localdive, walidboulanouar/freefall (star-velocity flag) — Fast Company / PPC Land / GitHub topic search / Show HN
+2026-12-18 — Box × Claude plugin on MCP File Uploads + Box industry Claude skills (life sciences/legal VDR/financial services) — SiliconANGLE / Techzine / Google News via SerpAPI
+2026-12-18 — Google suspends GCP project over suspected Gemini terms violation (canarics); "I don't want your Claude output"; Anthropic Economic Index "Undercurrents" — HN
+2026-12-18 — Claude Conjectures ($100M biology grants); Alpöge–Anthropic math dispute; Claude agents 8:1 staff coverage; Arm model hardware standard — anthropic.com / Axios / HN / Google News via SerpAPI
+2026-12-18 — GitHub MCP Code Quality findings; Eligible healthcare MCP; Infisical MCP; Burp MCP; Panzura Nexus MCP; Waldek one-tool-per-endpoint anti-pattern; Manufact/beacon MCP graders — GitHub Blog / Google News via SerpAPI / X via SerpAPI
+2026-12-18 — Perplexity Browser in the Agent API; HarnessKG hypergraph memory; Anthropic/OpenAI Go SDK +75 MB; AI agent earns college degree (NYT/Inside Higher Ed) — HN / Google News via SerpAPI
+2026-12-18 — TalonSummonerCarve/cursor-ai-agent-skills, SymbolEagleSeek/n8n-cloud-automation-tool, SmashBuntingCorridor/lingxing-erp-api-client (0-fork farming pattern); witnesstodark/broken-sky (off-focus) (not picked) — GitHub topic search

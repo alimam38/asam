@@ -890,3 +890,14 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-17 — Wh1isper/mcp-email-server (multi-account IMAP/SMTP MCP + plugin; per-account write perms, allowlists, loopback credential entry; BSD-3 ★446; acc #4118) — github.com/Wh1isper/mcp-email-server (Tier 3/4)
 2026-12-17 — mnsami/hermy (issue → worktree → PR workflow enforced by hooks; MIT ★2; acc #4114) — github.com/mnsami/hermy (Tier 4)
 2026-12-17 — bzdOS/hubd (files-first coordination hub: journal/tasks/queues/kanban in Markdown+JSONL via MCP/CLI; MIT ★6; acc #4098) — github.com/bzdOS/hubd (Tier 4)
+
+<!-- 2026-12-18 run -->
+2026-12-18 — Claude Code 2.1.352 (per-parameter MCP deny/ask rules; pluginRedirects managed setting; OTEL_LOG_TOOL_NAMES; headless/SDK/cloud resume + -p truncation fixes; synced-skill "Unknown skill" fix; connector re-auth fix; self-scheduled wake-up /loop fix) + Agent SDK Python v0.2.199 (Dec 17) — github.com/anthropics/claude-code CHANGELOG.md (Tier 1)
+2026-12-18 — MCP reference servers v2.9.0: GHSA-3vc8-qc33-7g2j (mcp-server-git ext:: credential leak, fixed 2026.12.18) + GHSA-rppc-7pwm-qf4p (server-filesystem head/tail quadratic CPU, fixed 2.5.0) (Dec 18) — github.com/modelcontextprotocol/servers (Tier 1)
+2026-12-18 — knowledge-work-plugins small-business 1.35.4 (allowed-tools removed from skill headers, #1502, Dec 17) — github.com/anthropics/knowledge-work-plugins (Tier 1)
+2026-12-18 — paxtechnologyservices/agent-blast-radius (deny/ask settings template, settings secret scanner, MCP tool-list pin; MIT ★0; acc #4139) — github.com/paxtechnologyservices/agent-blast-radius (Tier 4)
+2026-12-18 — dhruvil-codes/airgap (Rust MCP/CLI: untrusted installs/builds in microVMs or Docker, injection scan, supply-chain audit, canaries; Apache-2.0 ★34; acc #4126) — github.com/dhruvil-codes/airgap (Tier 4)
+2026-12-18 — Wise for AI official MCP (read-only; drafts approved in Wise; per-profile consent; revocable; ChatGPT + Claude; reported Dec 17) — wise.com/feature/wise-for-ai-mcp (Tier 2 vendor)
+2026-12-18 — swk-tools/threebot (self-hosted persistent Claude Code sessions, scheduled fresh-session routines with zero-token gates, credential vault, MCP, PWA push; MIT ★145; acc #4135) — github.com/swk-tools/threebot (Tier 3/4)
+2026-12-18 — JardiniTsai/spider-web (idea-spread then grilling skill; MIT ★4; acc #4133) — github.com/JardiniTsai/spider-web (Tier 4)
+2026-12-18 — EmileBrunelle/vitae-agent-skill (Typst résumé builder, verified PDF/ATS checks, adversarial review; MIT ★0; acc #4136) — github.com/EmileBrunelle/vitae-agent-skill (Tier 4)

@@ -1212,3 +1212,13 @@ Format: `YYYY-MM-DD — name — reason — source`.
 2026-12-18 — TechCabal "Claude Code skills for fintech apps in Africa" (Dec 18) — page not verified; African payment rails off-lane for Hypomone (Tier 4)
 2026-12-18 — GitHub lane search: AmmarMSalim/Guided-Tutor (adult one-question-at-a-time self-tutor, ★0; not K-12 teacher-facing), Placester real-estate plugin, other new MCP repos off-focus (Tier 4)
 2026-12-18 — Repeats in last-24h results: alexei-led/claude-router, coleam00/skills, mohitagw15856/pm-claude-skills, majiayu000 skill registry, newrelic/claude-code-plugin, Claude for Teachers (Jul/Aug), Salesforce in Claude (all seen/skipped) (Tier 1–4)
+
+<!-- 2026-12-19 run -->
+2026-12-19 — modelcontextprotocol/registry v1.8.37–v1.8.39 (moderation preview, hosted MCP discovery in preview, signed sweep verifying hosted alternatives, admin sweep approvals; #2027–#2032) + spec docs client/extension support matrices and Python SDK tutorial links (#3664/#3667/#3668) — registry/docs increments (Tier 1/2)
+2026-12-19 — claude-plugins-official claude-for-manufacturing 1.0.2/1.0.3 (#7391/#7395) — off-lane; knowledge-work-plugins security-guidance pin bump to 2.0.27 (#1506) — security-guidance 2.0.27 already seen 12-16 (Tier 1)
+2026-12-19 — pratikcghag/SqlMigrationGuard (migration-hazard analyzer + Expand-Contract planner + GitHub Action + MCP server; SQL Server/PostgreSQL/EF Core; MIT ★0) — .NET/Roslyn/EF Core-centric, stack mismatch for Hypomone's Postgres ledger; revisit if a migration gate is needed (Tier 4)
+2026-12-19 — killabayte/shinobi (research-before-planning skill; needs Shogun skill + Exa plugin; MIT ★0) — overlaps installed research/plan skills; depends on a two-repo chain (Tier 4)
+2026-12-19 — abusamet/vectormind-mcp (local semantic memory MCP, hybrid vector+BM25, namespaces, TTL; ★0, day zero) — Meridia corpus/RAG adjacent but too new to judge; revisit (Tier 4)
+2026-12-19 — News, off-lane: Paubox MCP connector + plugin in Claude Directory (Dec 16, HIPAA-secure email), Pipe17 Anthropic-verified OMS (Dec 15), ICF global-health MCP (Dec 17), Metricool TikTok/YouTube/LinkedIn MCP guides, Educational Systems FCU on Alkami (bank platform, not tooling), Composio Google Classroom MCP page (Classroom seen) (Tier 2/4)
+2026-12-19 — GitHub lane-search off-focus: linxule/kimi-plugin-cc, TexasInstruments/ti-agentic-skills, ffroliva/gflow-cli, keli-wen/cospan, rui93989663-arch/Codex-MCP-Center, j3lte/dutch-data, suyashrana01/design-lens, Forlorn0X/lorn-equity-research, zhuyansen/awesome-3d-skills, inbharatai/claude-skills source-evaluator (Tier 4)
+2026-12-19 — Repeats in last-24h results: mohitagw15856/pm-claude-skills (06-25), Sign in with Claude (12-17), Mailazy MCP (12-18 skip), Claude for Teachers (Jul/Aug/Nov) (Tier 1–4)

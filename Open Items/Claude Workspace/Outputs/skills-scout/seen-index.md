@@ -901,3 +901,10 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-18 — swk-tools/threebot (self-hosted persistent Claude Code sessions, scheduled fresh-session routines with zero-token gates, credential vault, MCP, PWA push; MIT ★145; acc #4135) — github.com/swk-tools/threebot (Tier 3/4)
 2026-12-18 — JardiniTsai/spider-web (idea-spread then grilling skill; MIT ★4; acc #4133) — github.com/JardiniTsai/spider-web (Tier 4)
 2026-12-18 — EmileBrunelle/vitae-agent-skill (Typst résumé builder, verified PDF/ATS checks, adversarial review; MIT ★0; acc #4136) — github.com/EmileBrunelle/vitae-agent-skill (Tier 4)
+
+<!-- 2026-12-19 run -->
+2026-12-19 — Claude Code 2.1.353 (Skills from MCP servers GA; MCP duplicate-call-after-credential-rejection + transport/reconnect fixes; pluginRedirects data-loss fix; managed sandbox:false regression fix; find -prune -delete refused; SubagentStop blocks SubagentHandback; -p fallback empty-result fix; Opus 4.1 Bedrock retirement Jan 8 2027) + Agent SDK Python v0.2.200 (Dec 18) — github.com/anthropics/claude-code CHANGELOG.md (Tier 1)
+2026-12-19 — aniketatgithub/skill-detonation-census (3,204-skill supply-chain audit, bubblewrap detonation w/ canary secrets, 8.6% risky / 0 confirmed malice, pre-install checklist skill; MIT ★0) — github.com/aniketatgithub/skill-detonation-census (Tier 4)
+2026-12-19 — longevitywxz/OmniAgent (verify AI-written reports' numbers/citations against original data; local-first, deterministic; PyPI omniagent-evidence + MCP; Apache-2.0 ★51) — github.com/longevitywxz/OmniAgent (Tier 3/4)
+2026-12-19 — phuryn/product-engineering (38 skills: decide → build → second-model review → release; /product:start-here; MIT ★1,261) — github.com/phuryn/product-engineering (Tier 3)
+2026-12-19 — mickichow/santa (/wish + /santa: rough idea → GitHub issue w/ acceptance criteria, read-only evidence review of the returned change; evals; MIT ★0) — github.com/mickichow/santa (Tier 4)

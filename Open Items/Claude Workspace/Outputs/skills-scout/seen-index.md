@@ -908,3 +908,11 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-19 — longevitywxz/OmniAgent (verify AI-written reports' numbers/citations against original data; local-first, deterministic; PyPI omniagent-evidence + MCP; Apache-2.0 ★51) — github.com/longevitywxz/OmniAgent (Tier 3/4)
 2026-12-19 — phuryn/product-engineering (38 skills: decide → build → second-model review → release; /product:start-here; MIT ★1,261) — github.com/phuryn/product-engineering (Tier 3)
 2026-12-19 — mickichow/santa (/wish + /santa: rough idea → GitHub issue w/ acceptance criteria, read-only evidence review of the returned change; evals; MIT ★0) — github.com/mickichow/santa (Tier 4)
+
+<!-- 2026-12-20 run -->
+2026-12-20 — Anthropic "Expanding our safeguards on AI research" (next Opus blocks LLM pretraining/tokenizer/architecture/optimizer/scaling help at all sizes; fallback to earlier model in apps, API opt-in; non-LLM ML not targeted; fine-tuning/RAG unaddressed; no appeal process; Dec 19) — anthropic.com/news/expanding-safeguards-ai-research (Tier 1)
+2026-12-20 — anthropics/rattle (Rattle research preview: Rust-like dependently-typed language, contracts proved to x86 bytes, AnTT checker, x86 model; two Agent Skills; Apache-2.0; unmaintained, unaudited; repo Dec 17) — github.com/anthropics/rattle (Tier 1)
+2026-12-20 — ARJ99/Twin-Skill (audit-only: duplicate skill names across scopes + "twin" skills with clashing approaches; MIT ★1) — github.com/ARJ99/Twin-Skill (Tier 4)
+2026-12-20 — ElVisDstaiculescu5/bench (job kits: toggles skillOverrides/enabledPlugins per kit, name-only tier, backups + dry-run; v0.1, Windows-tested; MIT ★1) — github.com/ElVisDstaiculescu5/bench (Tier 4)
+2026-12-20 — akm1609/ultimate-dba-skill (engine-aware DBA skill: read-only snapshot audit, migration review, schema/query tuning, CI perf budgets; MIT ★3) — github.com/akm1609/ultimate-dba-skill (Tier 4)
+2026-12-20 — barlasardic/rec-letter (teacher/counselor recommendation-letter plugin: interview → confirmed fact sheet → draft → 4 reviewers → revise; MIT ★1) — github.com/barlasardic/rec-letter (Tier 4)

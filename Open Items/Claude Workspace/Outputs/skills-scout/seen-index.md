@@ -916,3 +916,15 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-20 — ElVisDstaiculescu5/bench (job kits: toggles skillOverrides/enabledPlugins per kit, name-only tier, backups + dry-run; v0.1, Windows-tested; MIT ★1) — github.com/ElVisDstaiculescu5/bench (Tier 4)
 2026-12-20 — akm1609/ultimate-dba-skill (engine-aware DBA skill: read-only snapshot audit, migration review, schema/query tuning, CI perf budgets; MIT ★3) — github.com/akm1609/ultimate-dba-skill (Tier 4)
 2026-12-20 — barlasardic/rec-letter (teacher/counselor recommendation-letter plugin: interview → confirmed fact sheet → draft → 4 reviewers → revise; MIT ★1) — github.com/barlasardic/rec-letter (Tier 4)
+
+<!-- 2026-12-21 run -->
+2026-12-21 — Auto mode changes Feb 16, 2027 (server-side safety checks; CC ≥2.1.345, Desktop ≥19.9903.1, SDK Py ≥0.2.192/TS ≥0.3.345, Action ≥1.0.298; drop CLAUDE_CODE_AUTO_MODE_SERVER=0 on self-hosted; Dec 18) — claude.com/changelog/auto-mode-changes-february-16 (Tier 1)
+2026-12-21 — Self-hosted Agent Proxy for Claude Code (beta; internal APIs without credentials; Dec 18) — claude.com/changelog/proxy-for-self-hosted-claude-code (Tier 1)
+2026-12-21 — MCP tool images on the Messages API (beta; remote MCP tool images reach the model; Dec 18) — claude.com/changelog/mcp-tool-images-on-the-messages-api (Tier 1)
+2026-12-21 — Browser-task saved logins (beta) + secure form for PINs/API keys + Team 2-step code fill (Dec 18) — claude.com/changelog/saved-logins-for-browser-tasks (Tier 1)
+2026-12-21 — Anthropic "Claude is not intended for children" (Australian inquiry submission; reported Dec 15/21) — zerohedge.com / indiatoday.in (Tier 2 press)
+2026-12-21 — CallmeLudii/learn-dont-copy (hint-first tutor skill, misconception + transfer check; no licence ★0) — github.com/CallmeLudii/learn-dont-copy (Tier 4)
+2026-12-21 — joehahn/agent-banking-research ("Block, Allow, or Build a Door": community banks/CUs vs customers' AI agents; 48 sources; CC BY 4.0) — github.com/joehahn/agent-banking-research (Tier 4)
+2026-12-21 — connoroday/kya-gate (Stripe refund gateway: customer-bound grants, caps, human hold, audit; Apache-2.0 pre-1.0) — github.com/connoroday/kya-gate (Tier 4)
+2026-12-21 — Hello-Sri/agentic-erp-platform-public (governed ERP writes held for approval, audit log, dashboard, MCP gateway; no licence) — github.com/Hello-Sri/agentic-erp-platform-public (Tier 4)
+2026-12-21 — CAUTION star-farmed "curated Agent Skills kit" wave (quail8286/postgres-rls-kit, falconer1340/vector-search-rag-kit, jordan4391/supabase-edge-kit, yogurtharbour7092/mcp-claude-kit et al.; ~200★ in hours, contents ≠ titles) — github.com (Tier 4)

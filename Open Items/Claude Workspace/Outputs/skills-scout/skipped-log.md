@@ -1251,3 +1251,16 @@ Format: `YYYY-MM-DD — name — reason — source`.
 2026-12-21 — Harrypatria/proof-cv (career/academic application skill ★12) — PBD-OS adjacent; overlaps installed career-navigator/cv-builder (Tier 4)
 2026-12-21 — QuickBooks/Link My Books SEO repos (jvfoel4, oyr1291, xdumn966, uxvvwu9, vtfvwq511) — affiliate spam (Tier 4)
 2026-12-21 — Repeats: The Information "Anthropic hobbles Claude's research skills" (Dec 19 = 12-20 safeguards item), skill-validator, gamedev skills, jfrog, Hoppscotch MCP, claude-router, pm-claude-skills, Box plugin, Pipe17 (seen) (Tier 2–4)
+
+<!-- 2026-12-22 run -->
+2026-12-22 — Claude 3D Builds beta (new artifact type for 3D models; Dec 21) — no venture fit today; revisit if a prototyping need arises (Tier 1)
+2026-12-22 — Admin API returns Claude Academy enrollments (eligible Enterprise only) + "better time estimates" in 5.6 — not on Ali's plan / minor (Tier 1)
+2026-12-22 — Google Cloud Agent Registry: 3-legged OAuth for MCP servers (docs, Dec 21) — Aegis-adjacent auth pattern; GCP not in stack; not read in full (Tier 2)
+2026-12-22 — atsolute/pitcrew (cross-session handoff skill; pushes routine work without approval) — overlaps installed Baton/handoff tooling + hub master handoff file (Tier 4)
+2026-12-22 — Oscilla-Sound/Oscilla (music-generation MCP, Apache-2.0 ★5) — KSW music-tooling, logged generously; KSW dormant (Tier 4)
+2026-12-22 — CAUTION day50-dev/unrefuse (plugin that auto-switches models on refusals) — circumvents safety refusals; do not install (Tier 4)
+2026-12-22 — Robinhood agentic trading in ChatGPT/Grok; cTrader MCP in GitHub MCP Registry — trading, not lending (Tier 2 press)
+2026-12-22 — Smartsheet MCP server, Iterable MCP on Snowflake Marketplace — tools not in stack (Tier 2)
+2026-12-22 — Design/animation skill wave: Motionsites-AI/walk-in-skill, aimrdy/pixel-worlds, tensorlabtech/image-pro-max, uxe-skills, flydeck, isometric-flow-studio, scrollable-website-skill — no venture need; Claude Design/Artifacts cover it (Tier 4)
+2026-12-22 — Misc new skills: Giscardo1/convert-documents-to-markdown (Mac-only OCR), hyn128/notes-into-orbit, getfrugal/frugal, leetcode-dsa-skill, curriculo-analise, arabic/Somali skills, JoasASantos defensive SOC skills — overlap or no fit (Tier 4)
+2026-12-22 — Repeats: gouzikit/claude-defender (multi-account anti-ban; ToS risk), TI agentic skills, SimpleEnglish, open-gsd/gsd-core, Origen/Omni-53/Nymbus/Carrington/LenderWiki/LoanPro — seen or already skipped (Tier 2–4)

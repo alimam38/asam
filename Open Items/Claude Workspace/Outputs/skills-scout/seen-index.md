@@ -928,3 +928,15 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-21 — connoroday/kya-gate (Stripe refund gateway: customer-bound grants, caps, human hold, audit; Apache-2.0 pre-1.0) — github.com/connoroday/kya-gate (Tier 4)
 2026-12-21 — Hello-Sri/agentic-erp-platform-public (governed ERP writes held for approval, audit log, dashboard, MCP gateway; no licence) — github.com/Hello-Sri/agentic-erp-platform-public (Tier 4)
 2026-12-21 — CAUTION star-farmed "curated Agent Skills kit" wave (quail8286/postgres-rls-kit, falconer1340/vector-search-rag-kit, jordan4391/supabase-edge-kit, yogurtharbour7092/mcp-claude-kit et al.; ~200★ in hours, contents ≠ titles) — github.com (Tier 4)
+
+<!-- 2026-12-22 run -->
+2026-12-22 — Claude Opus 5.6 + Sonnet 5.6 GA (claude-opus-5-6 / claude-sonnet-5-6; 1M ctx; $4/$20, $2/$10; Opus fast mode $8/$40 on GCP; 2x usage Dec 21–Jan 3) — anthropic.com/claude-opus-5-6-and-sonnet-5-6 (Tier 1)
+2026-12-22 — 5.6 API breaking changes (thinking always on; structured-outputs-v2 no schema guarantee; thinking summaries not streamed; Opus 5.6 data retention default; Dec 21) — claude.com/changelog (Tier 1)
+2026-12-22 — Claude Code 2.1.354/2.1.355 (5.6 defaults, effort→medium, connector file transfers, sandbox.filesystem.ask, MEMORY.md 200-line/25KB warning; -p fixes) — github.com/anthropics/claude-code CHANGELOG (Tier 1)
+2026-12-22 — Claude Duet model + effort choice (Pro/Max/Ultra, Team if allowed; Dec 21) — claude.com/changelog/choose-claude-duet-model-on-more-plans (Tier 1)
+2026-12-22 — gitua-dev/purrmit (local permissions center for MCP/skills/plugins/hooks; Apache-2.0 v0.1) — github.com/gitua-dev/purrmit (Tier 4)
+2026-12-22 — giovdk21/git-broker-mcp (operator-approved git broker, per-token perms, JSONL audit; MIT) — github.com/giovdk21/git-broker-mcp (Tier 4)
+2026-12-22 — xhublist/mcpfrisk (static MCP security scanner, SARIF; MIT) — github.com/xhublist/mcpfrisk (Tier 4)
+2026-12-22 — VSForce/mcpxray (MCP token profiler + config secret audit; MIT) — github.com/VSForce/mcpxray (Tier 4)
+2026-12-22 — sujay2306/mcp-orbit (self-hosted MCP gateway, scoped expiring tokens, call log; MIT) — github.com/sujay2306/mcp-orbit (Tier 4)
+2026-12-22 — andrewglynch/excel-model-decoder (workbook map/trace/risk flags → annotated copy; MIT) — github.com/andrewglynch/excel-model-decoder (Tier 4)

@@ -378,3 +378,13 @@ Dedup log across runs. Format: `YYYY-MM-DD — name — source`. Date is the run
 2026-12-18 — GitHub MCP Code Quality findings; Eligible healthcare MCP; Infisical MCP; Burp MCP; Panzura Nexus MCP; Waldek one-tool-per-endpoint anti-pattern; Manufact/beacon MCP graders — GitHub Blog / Google News via SerpAPI / X via SerpAPI
 2026-12-18 — Perplexity Browser in the Agent API; HarnessKG hypergraph memory; Anthropic/OpenAI Go SDK +75 MB; AI agent earns college degree (NYT/Inside Higher Ed) — HN / Google News via SerpAPI
 2026-12-18 — TalonSummonerCarve/cursor-ai-agent-skills, SymbolEagleSeek/n8n-cloud-automation-tool, SmashBuntingCorridor/lingxing-erp-api-client (0-fork farming pattern); witnesstodark/broken-sky (off-focus) (not picked) — GitHub topic search
+
+2026-12-22 — Claude Opus 5.6 + Sonnet 5.6 (Dec 21; same price, thinking always on, effort resets to medium, safeguard rerouting, 2× holiday limits to Jan 3; Claude Code 2.1.354 default) — anthropic.com / HN / simonwillison.net / CHANGELOG
+2026-12-22 — JFrog LeaderboardCoup: ~9,100 malicious skills on skills.sh (surge.sh + *-kit repos) → Windows infostealer — research.jfrog.com / HN
+2026-12-22 — Anthropic "Expanding our safeguards on AI research" (LLM-pretraining block) + backlash (MITNC license, Goodbye Anthropic, false-positive refusal threads, Constitution update) — anthropic.com / CNBC / HN
+2026-12-22 — Claude Code 2.1.353–355 (Skills over MCP GA; connector file send/save; MEMORY.md size warning; sandbox.filesystem.ask; cloud scheduled-task >20 list fix) — CHANGELOG / Pillitteri via SerpAPI
+2026-12-22 — alpkeskin/makegood (agent action transaction server, compensation/no blind retries; 4 stars, unvetted); crocs/redhand (catch agents weakening tests) — GitHub topic search
+2026-12-22 — Anthropic Agents Forum NYC Feb 9; Claude Code voice + desktop mid-task replies; Copilot Cowork shares Claude Cowork engine (claim) — Google News / X via SerpAPI
+2026-12-22 — Anthropic Rattle language + parser-bug threads; commontraces.org; "Don't pay Claude API rates"; structured outputs post-5.5 (unverified); Google coding-agent token tool; OpenAI agent experiment halted; NVIDIA NOCA; Vending-Bench 3 — HN
+2026-12-22 — Daniel-Ve/cadenca; sujay2306/mcp-orbit; stencil-hq/roboomp — GitHub topic search
+2026-12-22 — Sudhendra/pretrain-index (velocity flag); krishna-bairagi/* (farming pattern); day50-dev/unrefuse (refusal evasion) (not picked) — GitHub topic search / Show HN

@@ -940,3 +940,16 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-22 — VSForce/mcpxray (MCP token profiler + config secret audit; MIT) — github.com/VSForce/mcpxray (Tier 4)
 2026-12-22 — sujay2306/mcp-orbit (self-hosted MCP gateway, scoped expiring tokens, call log; MIT) — github.com/sujay2306/mcp-orbit (Tier 4)
 2026-12-22 — andrewglynch/excel-model-decoder (workbook map/trace/risk flags → annotated copy; MIT) — github.com/andrewglynch/excel-model-decoder (Tier 4)
+
+<!-- 2026-12-23 run -->
+2026-12-23 — Claude's constitution v2 (multi-agent section; human approval in long autonomous work; "safely passive"; exemplary professional test; CC0 1.0; Dec 21) — anthropic.com/news/updating-claudes-constitution (Tier 1)
+2026-12-23 — Alignment technical reports (training methods + evaluations) + "Piloting a speed limit on AI self-improvement" (Dec 21) — anthropic.com/research/aligning-claude · anthropic.com/news/piloting-a-speed-limit (Tier 1)
+2026-12-23 — Projects can message each other (beta; Pro/Max/Ultra; Allow once/Always allow; Dec 22) — claude.com/changelog/projects-can-message-each-other (Tier 1)
+2026-12-23 — Developer Platform Dec 22: Resumable Messages beta (resumption-2026-10-08) + Enterprise analytics null fields/in-month costs + Claude Tag Bundle credentials/domains beta — docs.claude.com release notes (Tier 1)
+2026-12-23 — Claude Code experimental advisor off by default Jan 5 2027 (env var to re-enable) + Claude Code 2.1.356 (bug fixes) — claude.com/changelog/claude-code-advisor-turns-off-by-default (Tier 1)
+2026-12-23 — RELAI benchmark: superpowers/mattpocock/karpathy/ponytail/agent-skills/pstack worse in 18 of 24 skill-agent combos (Dec 17) — relai.ai blog · pasqualepillitteri.it (Tier 4)
+2026-12-23 — auditscan-sh/mcpproof (MCP manifest pinning, deterministic policy gate, signed receipts + Merkle ledger; pre-alpha Apache-2.0 ★3) — github.com/auditscan-sh/mcpproof (Tier 4)
+2026-12-23 — JorgeFi18/quote-desk-mcp (submit-never-approve MCP, server-enforced permissions, Postgres audit_log; MIT ★4) — github.com/JorgeFi18/quote-desk-mcp (Tier 4)
+2026-12-23 — Nubank MCP server for ChatGPT/Claude (opt-in scoped read, Pix prep w/ in-app password + caps; Dec 14) + BTG Pactual lookup-only — ibl.ai/blog/nubank-for-ais-mcp-server-chatgpt-claude-what-banks-share (Tier 4)
+2026-12-23 — cyanheads/nsf-awards-mcp-server (NSF awards search/records/funding totals + SQL; hosted endpoint; Apache-2.0 ★1) — github.com/cyanheads/nsf-awards-mcp-server (Tier 4)
+2026-12-23 — ThomasMoreAI/legal-skills-open (18k+ SKILL.md legal skills, 54 jurisdictions; Apache-2.0 ★162) — github.com/ThomasMoreAI/legal-skills-open (Tier 3/4)

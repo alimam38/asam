@@ -953,3 +953,12 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-23 — Nubank MCP server for ChatGPT/Claude (opt-in scoped read, Pix prep w/ in-app password + caps; Dec 14) + BTG Pactual lookup-only — ibl.ai/blog/nubank-for-ais-mcp-server-chatgpt-claude-what-banks-share (Tier 4)
 2026-12-23 — cyanheads/nsf-awards-mcp-server (NSF awards search/records/funding totals + SQL; hosted endpoint; Apache-2.0 ★1) — github.com/cyanheads/nsf-awards-mcp-server (Tier 4)
 2026-12-23 — ThomasMoreAI/legal-skills-open (18k+ SKILL.md legal skills, 54 jurisdictions; Apache-2.0 ★162) — github.com/ThomasMoreAI/legal-skills-open (Tier 3/4)
+
+<!-- 2026-12-24 run -->
+2026-12-24 — Anthropic R&D Automation Index update "How AI is changing AI research" (~51% AL4 late Nov; 96.4% merged code by agents Nov 30; no AL5; Epoch AL0–AL5; Dec 21) — anthropic.com via unite.ai / ai-tldr.dev (Tier 1)
+2026-12-24 — OSS Scanner early results (594 projects, 85,077 reports, 21,337 patched; private GitHub Security Advisories; Dec 22) — anthropic.com/research/oss-scanner-dec-2026 (Tier 1)
+2026-12-24 — anthropics/crypto-notes (222 "By Claude" cryptography notes incl. Bitcoin/Zcash post-quantum reviews; as-is, no PRs; Dec 22) — github.com/anthropics/crypto-notes (Tier 1)
+2026-12-24 — Claude Code 2.1.357 (bug fixes) + 2.1.358 (Windows auto mode checks implicit-target rm in Git Bash; Dec 23–24) — github.com/anthropics/claude-code CHANGELOG (Tier 1)
+2026-12-24 — tunnabri-ops/PL-9 (zero-dep JSON policy gate allow/deny/approval, hash-chained audit, policy lint; MIT ★0) — github.com/tunnabri-ops/PL-9 (Tier 4)
+2026-12-24 — averoftlabs/averoft-gate (agent identity/authority, SoD, spend caps, human approvals, tamper-evident audit, MCP; README Apache-2.0 / GH NOASSERTION, beta v0.6.1) — github.com/averoftlabs/averoft-gate (Tier 4)
+2026-12-24 — CAUTION Windows MCP impersonation wave (make-mcp, mcp-inspector, pipedream-mcp, zapier-mcp, mcp-cli, playwright-mcp, mcp-hub, smithery-ai, goose-ai; ~130★ in hours, NOASSERTION; Dec 22) — github.com (Tier 4)

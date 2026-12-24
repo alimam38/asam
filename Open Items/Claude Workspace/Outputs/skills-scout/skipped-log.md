@@ -1282,3 +1282,17 @@ Format: `YYYY-MM-DD — name — reason — source`.
 2026-12-23 — maxdeg0/opus-5.6 (autonomous trading loop) — trading, not lending (Tier 4)
 2026-12-23 — Design/video/animation skill wave (walk-in-skill repeat, pixel-worlds repeat, code-animation-skill, film-director, show-my-code, insane-motion-graphics, saas-motion-video, mesin-viral, dopedesign, taste-test) — no venture need (Tier 4)
 2026-12-23 — Misc new skills: bijuname hidden-revenue/DPDP (India), cjunekim/expert-gap-review, cv-wingman, agente-de-vagas, app-store-preflight, mvp-activities, phanes ads, nekt/apideck MCP pages — no fit or overlap (Tier 4)
+
+<!-- 2026-12-24 run -->
+2026-12-24 — anthropics/skills #2448 claude-api skill (Opus/Sonnet 5.6) — repeat of 12-23 skip — github.com/anthropics/skills (Tier 1)
+2026-12-24 — Box tightens Claude integration (Dec 17) — off-window; Box not in stack — siliconangle.com (Tier 2 press)
+2026-12-24 — Opus/Sonnet 5.6 press recycle (Dataconomy, WebDesignerDepot, TechCrunch 3D skills; Dec 21–23) — increment of 12-22 GA item (Tier 2 press)
+2026-12-24 — google/skills — repeat (=11-20) — github.com/google/skills (Tier 1/2)
+2026-12-24 — vestigonhq/vestigon (finds wallet keys in MCP configs/logs + MCP server code pinning; MIT ★89 in hours; macOS/Linux) — crypto-wallet focus, star velocity unvetted; pinning idea overlaps mcpproof 12-23 (Tier 4)
+2026-12-24 — foreverworks/mcps (Google Workspace MCPs, one audit line per call) — unverified; Workspace covered by existing connectors (Tier 4)
+2026-12-24 — jazzman3/AISX_AgentShield_v1.0.0 (agent security/governance platform; no licence ★1) — weaker than PL-9/averoft-gate (Tier 4)
+2026-12-24 — fastestdevalive/qotion (self-hosted Notion alt w/ MCP; MIT ★33) — no venture need (Tier 4)
+2026-12-24 — handsomepidian9527/ariq (read-only research companion MCP + skill; MIT ★31) — overlaps existing research skills (Tier 4)
+2026-12-24 — New-skill churn: ABurakk/paywall-expert, kinetic-reel-editor, insight-research-skills (CN), warganetizer, film-sejarah, dotta-experiments, super-claude-skill, video-reels-shorts — no venture fit (Tier 4)
+2026-12-24 — Didixbtt/claude-red-guide (78 offensive-security skills) — red-team, off focus/policy risk (Tier 4)
+2026-12-24 — Lending/K-12/Populi lane searches: only repeats (Nymbus, Narmi, Bud, Carrington, Wolters Kluwer, Origen; Claude for Teachers) — no new items (Tier 2)

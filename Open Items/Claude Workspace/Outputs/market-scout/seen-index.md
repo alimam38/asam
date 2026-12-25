@@ -388,3 +388,18 @@ Dedup log across runs. Format: `YYYY-MM-DD — name — source`. Date is the run
 2026-12-22 — Anthropic Rattle language + parser-bug threads; commontraces.org; "Don't pay Claude API rates"; structured outputs post-5.5 (unverified); Google coding-agent token tool; OpenAI agent experiment halted; NVIDIA NOCA; Vending-Bench 3 — HN
 2026-12-22 — Daniel-Ve/cadenca; sujay2306/mcp-orbit; stencil-hq/roboomp — GitHub topic search
 2026-12-22 — Sudhendra/pretrain-index (velocity flag); krishna-bairagi/* (farming pattern); day50-dev/unrefuse (refusal evasion) (not picked) — GitHub topic search / Show HN
+
+2026-12-25 — Opus 5.6 structured-outputs no longer guaranteed + billed on schema failure; covered-model 30-day mandatory retention (Opus 5.6) — platform.claude.com / support.claude.com / Notebookcheck / HN
+2026-12-25 — METR independent assessments of Anthropic agent control/monitoring (85% classifier evasion; 91 flagged examples removed) and worst-case misalignment — metr.org / The Atlantic / Reuters / HN
+2026-12-25 — Claude trust backlash threads ("Claude is stopping my everything"; "stop using Claude at work?"; "Anthropic doesn't need you forever") — HN
+2026-12-25 — Brand-squat cluster created Dec 22 (Mervew2003/langgraph, dongsheikh27/google-adk, repodebughub84/pydantic-ai, banerjee-xin623/playwright-mcp, alekseevgrigory/mcp-inspector, crngo/mcp-cli, nugroho-jose/mcp-hub, Ilhamyildiz62/make-mcp, jyotisidorov/haystack-ai, masonzhou848/agno-agents; ~260★/0 forks) (not picked as tools) — GitHub topic search
+2026-12-25 — QuickBooks MCP commodity wave (Activepieces, G-Accon, Apideck, Voder, AccountingKit, HexaSync, Conductor QB Desktop) — Google via SerpAPI
+2026-12-25 — Claude Code Projects can message each other; Cherny "95% Projects" — X via SerpAPI
+2026-12-25 — Claude Code 2.1.355–358 (bug fixes; Windows auto-mode rm check) — CHANGELOG
+2026-12-25 — E2B Firecracker vs gVisor agent sandboxes; GLM-5.4 weights; erfanzar/inferrex — HN
+2026-12-25 — anthropics/crypto-notes + symbolic.software read; Anthropic OSS Scanner Dec results; Rattle lineage audit; FT self-improving AI by summer; Decoder "shadow company" — HN / anthropic.com
+2026-12-25 — Google Search Console MCP (unlisted, being taken down); MacStories NotesCTL/MailCTL/PhotoCTL; Things Claude/ChatGPT; PrusaSlicer 3.0 MCP; Microsoft MCP Server for IT Admins threads; Waldek MCP context-cost post — Google News / X via SerpAPI
+2026-12-25 — Meta Muse Network; Shopify Shell; Google ad platforms banning AI agents (unverified) — Google News via SerpAPI / HN
+2026-12-25 — orbitnorth/lumind; dineshvg/agent-board; thom-heinrich/piratecontextprotocol; ianchitdas/Jade — GitHub topic search / Show HN
+2026-12-25 — "Blood" language repo wave (danielwh2/native-kit, 0xkernveil/BloodDB, robzilla1738/blood-computer-use, BenGFly/retina, six-tech/BAdk) (watch; not picked) — GitHub topic search
+2026-12-25 — realMatthewhsu/folkbench-mcp; Octobersama/android-jailbreak-skills (off focus; not picked) — GitHub topic search

@@ -962,3 +962,11 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-24 — tunnabri-ops/PL-9 (zero-dep JSON policy gate allow/deny/approval, hash-chained audit, policy lint; MIT ★0) — github.com/tunnabri-ops/PL-9 (Tier 4)
 2026-12-24 — averoftlabs/averoft-gate (agent identity/authority, SoD, spend caps, human approvals, tamper-evident audit, MCP; README Apache-2.0 / GH NOASSERTION, beta v0.6.1) — github.com/averoftlabs/averoft-gate (Tier 4)
 2026-12-24 — CAUTION Windows MCP impersonation wave (make-mcp, mcp-inspector, pipedream-mcp, zapier-mcp, mcp-cli, playwright-mcp, mcp-hub, smithery-ai, goose-ai; ~130★ in hours, NOASSERTION; Dec 22) — github.com (Tier 4)
+
+<!-- 2026-12-25 run -->
+2026-12-25 — Magma Teachers connector (MagmaMath drafts + class heatmaps) + anthropics/k12-teacher-skills v0.12.0 (PR #15, Dec 7) [backfilled] — claude.com/marketplace/connectors/magma-teachers (Tier 1)
+2026-12-25 — "Tools for building a golden library for all of mathematics" — AI-built quantum-topology Lean library + semantic-review audit (~1% critical/major errors in 6 outside AI libraries; Dec 23) — anthropic.com/research/tools-for-a-golden-library (Tier 1)
+2026-12-25 — METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems (85% of 861 attacks past classifiers; opt-out metadata; Dec 22) — metr.org/blog/2026-12-22-anthropic-control-assessment (Tier 2)
+2026-12-25 — woodfordintegrations-collab/k12-lesson-toolkit-for-claude-code (7-tool open-data K-12 standards MCP + doc renderer; unaffiliated) — github.com/woodfordintegrations-collab/k12-lesson-toolkit-for-claude-code (Tier 4)
+2026-12-25 — CAUTION chrischall/infinitecampus-mcp (unofficial Campus Parent MCP, 20 tools; ToS risk; MIT ★4) — github.com/chrischall/infinitecampus-mcp (Tier 4)
+2026-12-25 — Official vendor skill collections wave: Redis Agent Skills, Qdrant Skills, Salesforce Skills, AMD, Dataverse, Sanity Agent Toolkit, Runway Dev Skills + Snyk Studio MCP, Bitrise MCP, AgentQL MCP (Dec 24) — github.com/YusufStar/awesome-ai/releases/tag/2026-12-24 (Tier 3)

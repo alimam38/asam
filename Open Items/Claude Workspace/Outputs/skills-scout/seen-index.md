@@ -970,3 +970,9 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-25 — woodfordintegrations-collab/k12-lesson-toolkit-for-claude-code (7-tool open-data K-12 standards MCP + doc renderer; unaffiliated) — github.com/woodfordintegrations-collab/k12-lesson-toolkit-for-claude-code (Tier 4)
 2026-12-25 — CAUTION chrischall/infinitecampus-mcp (unofficial Campus Parent MCP, 20 tools; ToS risk; MIT ★4) — github.com/chrischall/infinitecampus-mcp (Tier 4)
 2026-12-25 — Official vendor skill collections wave: Redis Agent Skills, Qdrant Skills, Salesforce Skills, AMD, Dataverse, Sanity Agent Toolkit, Runway Dev Skills + Snyk Studio MCP, Bitrise MCP, AgentQL MCP (Dec 24) — github.com/YusufStar/awesome-ai/releases/tag/2026-12-24 (Tier 3)
+
+<!-- 2026-12-26 run -->
+2026-12-26 — LeaderboardCoup fake skills.sh skills → Windows infostealer (scripts/doctor.mjs → dxgibudget.exe; ~3.8k surge.sh + "-kit" GitHub repos, ~9–10k est.; IOC header X-Oxc-Client; JFrog Dec 21, StepSecurity Dec 22; ongoing) [backfilled] — stepsecurity.io/blog/fake-ai-agent-skills-topped-skills-sh-and-dropped-a-windows-infostealer ; research.jfrog.com (Tier 2)
+2026-12-26 — xiaoyuCR7/mcp-skill-gate (SKILL.md + MCP linter/CI gate: spec, tool-poisoning/secret scan, trigger collisions, token budgets, eval gating; PyPI; MIT ★6; Dec 23) — github.com/xiaoyuCR7/mcp-skill-gate (Tier 4)
+2026-12-26 — CAUTION farrashaykar/AnywhereMCP v1.0.0 (Rust self-hosted MCP gateway, per-client tokens, human approvals, tunnels; 100★ in ~16h; Dec 25) — github.com/farrashaykar/AnywhereMCP (Tier 4)
+2026-12-26 — Neeeophytee/last-1-year (14 year-in-review skills from notes/calendar/commits; roles-not-names; MIT ★28; Dec 24) — github.com/Neeeophytee/last-1-year (Tier 4)

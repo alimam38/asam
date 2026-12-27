@@ -976,3 +976,9 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-26 — xiaoyuCR7/mcp-skill-gate (SKILL.md + MCP linter/CI gate: spec, tool-poisoning/secret scan, trigger collisions, token budgets, eval gating; PyPI; MIT ★6; Dec 23) — github.com/xiaoyuCR7/mcp-skill-gate (Tier 4)
 2026-12-26 — CAUTION farrashaykar/AnywhereMCP v1.0.0 (Rust self-hosted MCP gateway, per-client tokens, human approvals, tunnels; 100★ in ~16h; Dec 25) — github.com/farrashaykar/AnywhereMCP (Tier 4)
 2026-12-26 — Neeeophytee/last-1-year (14 year-in-review skills from notes/calendar/commits; roles-not-names; MIT ★28; Dec 24) — github.com/Neeeophytee/last-1-year (Tier 4)
+
+<!-- 2026-12-27 run -->
+2026-12-27 — "Playable pages" for Claude (in development; step-based interactive pages in side pane, two-way chat, sandboxed, pinned; TestingCatalog Dec 26) — testingcatalog.com/anthropic-is-developing-playable-pages-for-claude (Tier 4)
+2026-12-27 — apache/gravitino-mcp-gateway (MCP SSO gateway: Okta/Keycloak/Entra, admin-approved access, encrypted creds, audit log, FastAPI; beta Apache-2.0 ★2) — github.com/apache/gravitino-mcp-gateway (Tier 3)
+2026-12-27 — ucsandman/DashClaw (unattended-agent approvals via fail-closed PreToolUse hooks, phone/Telegram/Discord inbox, Ed25519 decision ledger, MCP server; MIT ★~320) [backfilled] — github.com/ucsandman/DashClaw (Tier 4)
+2026-12-27 — cyanheads/end-of-support-mcp-server (EOL/EOS checks for devices, container stacks, SBOMs; stdio/HTTP) — github.com/cyanheads/end-of-support-mcp-server (Tier 4)

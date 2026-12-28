@@ -982,3 +982,7 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-27 — apache/gravitino-mcp-gateway (MCP SSO gateway: Okta/Keycloak/Entra, admin-approved access, encrypted creds, audit log, FastAPI; beta Apache-2.0 ★2) — github.com/apache/gravitino-mcp-gateway (Tier 3)
 2026-12-27 — ucsandman/DashClaw (unattended-agent approvals via fail-closed PreToolUse hooks, phone/Telegram/Discord inbox, Ed25519 decision ledger, MCP server; MIT ★~320) [backfilled] — github.com/ucsandman/DashClaw (Tier 4)
 2026-12-27 — cyanheads/end-of-support-mcp-server (EOL/EOS checks for devices, container stacks, SBOMs; stdio/HTTP) — github.com/cyanheads/end-of-support-mcp-server (Tier 4)
+
+<!-- 2026-12-28 run -->
+2026-12-28 — Claude Desktop "Umber Finch" device check (Windows; server-driven, 26 checks / 136-field local report; Anthropic staff: test vs resellers/account farms, "didn't read your chats", turned off Dec 27) — thedefiant.io / searchenginejournal.com / x.com/addyosmani (Tier 2 press + staff confirmation)
+2026-12-28 — turman17/skills-vs-claude-md (6-way knowledge placement experiment: none/CLAUDE.md/skill/subagent/prompt/hybrid; 72 trials $3.14; guided 6/6 vs none 0/6; skill ~37 tok always-on vs CLAUDE.md ~500; no licence ★0) — github.com/turman17/skills-vs-claude-md (Tier 4)

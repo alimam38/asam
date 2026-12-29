@@ -986,3 +986,12 @@ Format: `YYYY-MM-DD — name — source`.
 <!-- 2026-12-28 run -->
 2026-12-28 — Claude Desktop "Umber Finch" device check (Windows; server-driven, 26 checks / 136-field local report; Anthropic staff: test vs resellers/account farms, "didn't read your chats", turned off Dec 27) — thedefiant.io / searchenginejournal.com / x.com/addyosmani (Tier 2 press + staff confirmation)
 2026-12-28 — turman17/skills-vs-claude-md (6-way knowledge placement experiment: none/CLAUDE.md/skill/subagent/prompt/hybrid; 72 trials $3.14; guided 6/6 vs none 0/6; skill ~37 tok always-on vs CLAUDE.md ~500; no licence ★0) — github.com/turman17/skills-vs-claude-md (Tier 4)
+
+<!-- 2026-12-29 run -->
+2026-12-29 — smixs/fabrika ("Dark Factory" trust system for coding agents: answer-gated code unlock, deliberate breakage, second-agent review, human ship gate, mistakes→checks; Apache-2.0 ★31; Dec 28) — github.com/smixs/fabrika (Tier 4)
+2026-12-29 — jk-craft/agent-memory (governed four-tier long-term memory MCP: bi-temporal graph, AST drift guard, stdio+HTTP, web workbench; MIT ★7; Dec 27) — github.com/jk-craft/agent-memory (Tier 4)
+2026-12-29 — adobe/ai-repo-harness-guide (Repository Harnesses guide + harness-setup / harness-inspect skills: health check + full audit, context/file-size budgets, AGENTS.md/INVARIANTS.md; Apache-2.0 ★14; skill v1.0.0) — github.com/adobe/ai-repo-harness-guide (Tier 2/3)
+2026-12-29 — FlorianBruniaux/ctxharness (instruction-file drift detection for CLAUDE.md/rules, Claude Code + Codex config audit, portable reports; MIT ★32) [backfilled] — github.com/FlorianBruniaux/ctxharness (Tier 4)
+2026-12-29 — justbiar/clue (live map + editor of Markdown files Claude agents read; npx, zero deps; MIT ★22; Dec 28) — github.com/justbiar/clue (Tier 4)
+2026-12-29 — AtiaAbk/repo-ready (read-only pre-open scanner for downloaded repos: prompt traps, unsafe commands, leaked keys; stdlib Python; MIT ★6; Dec 28) — github.com/AtiaAbk/repo-ready (Tier 4)
+2026-12-29 — Finology-tech/finology-mcp (@finology/mcp-server: deterministic 2026 federal student-loan repayment math RAP/IBR/ICR/PSLF; MIT; pushed Dec 23) [backfilled] — github.com/Finology-tech/finology-mcp (Tier 4)

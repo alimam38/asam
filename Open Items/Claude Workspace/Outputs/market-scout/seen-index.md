@@ -403,3 +403,16 @@ Dedup log across runs. Format: `YYYY-MM-DD — name — source`. Date is the run
 2026-12-25 — orbitnorth/lumind; dineshvg/agent-board; thom-heinrich/piratecontextprotocol; ianchitdas/Jade — GitHub topic search / Show HN
 2026-12-25 — "Blood" language repo wave (danielwh2/native-kit, 0xkernveil/BloodDB, robzilla1738/blood-computer-use, BenGFly/retina, six-tech/BAdk) (watch; not picked) — GitHub topic search
 2026-12-25 — realMatthewhsu/folkbench-mcp; Octobersama/android-jailbreak-skills (off focus; not picked) — GitHub topic search
+
+2026-12-29 — Claude Desktop "Umber Finch" hidden fraud-prevention device check (Dec 15–27; removed; fixed Stable 20.3155.2 / Latest 20.9373.0 / Staggered 19.39161.8; mobile code too) + LayoutXML/Umber-Finch-check + DeClaude backlash — support.claude.com / HN / The Register / Axios / Google News via SerpAPI
+2026-12-29 — Opus 5.6 silent drift warning: check projects/skills with another provider (Claude Code team investigating) + Decoder "silently deletes research data" + Zvi "capable but troubled" — Reddit via HN / the-decoder.com / thezvi.substack.com
+2026-12-29 — FastAPI native MCP (app.mcp() via FastMCP; FastAPI auth deps not applied to tools) — fastapi.tiangolo.com / HN
+2026-12-29 — WEX identity-aware MCP gateway on Bedrock AgentCore + Bilgin Ibryam MCP Server Virtualization pattern — AWS ML blog / X via SerpAPI
+2026-12-29 — UK FCA warns against sharing bank logins with AI agents; US banks' agent-money alarm coverage — Al Jazeera / Anadolu / Oklahoman / MarketWatch via SerpAPI
+2026-12-29 — Crypto-mining campaign targets Claude Code/Cursor logins — CoinDesk via SerpAPI
+2026-12-29 — Anthropic controversy threads (engineer "Claude should be allowed to kill"; researchers-banned claims; Leanslop boycott) (off focus; not picked) — HN / Tom's Hardware / the-decoder.com
+2026-12-29 — Aligned-Institute/owasp-llm-procurement-checklist (OWASP LLM v2.0 + NIST AI 600-1 procurement kit) — HN
+2026-12-29 — jk-craft/agent-memory; smixs/fabrika; RapidataAI/poseidon-core; 1clawAI/redclaw; anycua/kalino; burgermato/metric-guard-agent — GitHub topic search / Show HN
+2026-12-29 — Waldek MCP non-use eval post; Addy Osmani "hand Claude Code bigger work"; $99 logic analyzer MCP — X via SerpAPI / CNX Software
+2026-12-29 — Blood language wave cont. (tonychang04/bloodbox, lusor-ai/blood-phone, yanstd888/bloodwall, awesome-blood-agents) (watch; not picked) — GitHub topic search
+2026-12-29 — andrew-babo/gflow4ai (~988★ in 2h, 0 watchers); binkljinokef/anthropics-skills & zeeekh35k/agent-browser (identical 207★/11, brand-squat); farrashaykar/not-just-x (skills-scout beat) (not picked) — GitHub topic search

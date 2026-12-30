@@ -995,3 +995,12 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-29 — justbiar/clue (live map + editor of Markdown files Claude agents read; npx, zero deps; MIT ★22; Dec 28) — github.com/justbiar/clue (Tier 4)
 2026-12-29 — AtiaAbk/repo-ready (read-only pre-open scanner for downloaded repos: prompt traps, unsafe commands, leaked keys; stdlib Python; MIT ★6; Dec 28) — github.com/AtiaAbk/repo-ready (Tier 4)
 2026-12-29 — Finology-tech/finology-mcp (@finology/mcp-server: deterministic 2026 federal student-loan repayment math RAP/IBR/ICR/PSLF; MIT; pushed Dec 23) [backfilled] — github.com/Finology-tech/finology-mcp (Tier 4)
+
+<!-- 2026-12-30 run -->
+2026-12-30 — CVE-2026-160584: affaan-m/ECC (ecc-universal) 1.10.0–<2.2.2 OS command injection via mcp-health-check hook (fixed 2.2.2; latest 2.2.3; CVSS 7.5–7.7; published Dec 27) — vulncheck.com / NVD (Tier 2)
+2026-12-30 — dannypenrose/mcp-gate (policy + human approval + tamper-evident audit log in front of any stdio MCP server; MIT ★0; Dec 30) — github.com/dannypenrose/mcp-gate (Tier 4)
+2026-12-30 — cyanheads/imf-mcp-server (IMF SDMX 3.0: WEO/BOP/CPI/FX/national accounts + lending arrangements; 7 tools + skill; Apache-2.0 ★6; v0.7.0) — github.com/cyanheads/imf-mcp-server (Tier 3/4)
+2026-12-30 — d-zam/bank-credit-health-explorer (FDIC API → dbt → DuckDB semantic layer → loan-loss dashboard; reference only, no licence) — github.com/d-zam/bank-credit-health-explorer (Tier 4)
+2026-12-30 — terrencebanks79-rgb/education-data-stats-plugin (14-skill bundle: SIS/Excel exports, SEL surveys, causal eval, FERPA-safe; no licence; Dec 27) — github.com/terrencebanks79-rgb/education-data-stats-plugin (Tier 4)
+2026-12-30 — jontyler21/snflwr.ai (offline K-12 safe AI tutoring, server-side reply filtering, parental oversight; NOASSERTION) — github.com/jontyler21/snflwr.ai (Tier 4)
+2026-12-30 — cessbub/ai-product-engineering-skills (44 skills: discovery→evals→pipelines→privacy/cost checks + independent reviewer; MIT ★7; Dec 29) — github.com/cessbub/ai-product-engineering-skills (Tier 4)

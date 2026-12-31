@@ -1004,3 +1004,10 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-30 — terrencebanks79-rgb/education-data-stats-plugin (14-skill bundle: SIS/Excel exports, SEL surveys, causal eval, FERPA-safe; no licence; Dec 27) — github.com/terrencebanks79-rgb/education-data-stats-plugin (Tier 4)
 2026-12-30 — jontyler21/snflwr.ai (offline K-12 safe AI tutoring, server-side reply filtering, parental oversight; NOASSERTION) — github.com/jontyler21/snflwr.ai (Tier 4)
 2026-12-30 — cessbub/ai-product-engineering-skills (44 skills: discovery→evals→pipelines→privacy/cost checks + independent reviewer; MIT ★7; Dec 29) — github.com/cessbub/ai-product-engineering-skills (Tier 4)
+
+<!-- 2026-12-31 run -->
+2026-12-31 — Claude Desktop v20.10192.0/.1 (skill-creation offer, live artifacts in Code, managedProjects, auto-continue at limit, oauth.autoConnect/enterpriseManaged for managed MCP, skill scan covers uploaded plugins, .mcpb/.dxt fix; Dec 29–30) — claude.com/docs/cowork/changelog (Tier 1)
+2026-12-31 — MonitorBankRates MCP connector (8 tools: live/avg deposit & loan rates 8k+ banks/CUs, institution health grades, HMDA top lenders, calculators; no auth) + RateZip + BrinkerAdvisor Rates (noted) — monitorbankrates.com/connector ; mcp.so/servers/monitorbankrates (Tier 2/4)
+2026-12-31 — ivaldesb/mcp-check (Go CI gate for MCP servers: contract/schema, stdout pollution, token budget, safe fuzzing, SARIF; MIT ★2; Dec 30) — github.com/ivaldesb/mcp-check (Tier 4)
+2026-12-31 — Mentioum/decision-mcp (local decision-model MCP: typed yes/no/choice/score, versioned JSON rubrics; MIT ★5; Dec 29) — github.com/Mentioum/decision-mcp (Tier 4)
+2026-12-31 — usesyna/syna (self-hosted workspace + permission-aware MCP, per-item confidentiality for people/search/agents; AGPL-3.0 ★36; Dec 29) — github.com/usesyna/syna (Tier 4)

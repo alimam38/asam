@@ -416,3 +416,14 @@ Dedup log across runs. Format: `YYYY-MM-DD — name — source`. Date is the run
 2026-12-29 — Waldek MCP non-use eval post; Addy Osmani "hand Claude Code bigger work"; $99 logic analyzer MCP — X via SerpAPI / CNX Software
 2026-12-29 — Blood language wave cont. (tonychang04/bloodbox, lusor-ai/blood-phone, yanstd888/bloodwall, awesome-blood-agents) (watch; not picked) — GitHub topic search
 2026-12-29 — andrew-babo/gflow4ai (~988★ in 2h, 0 watchers); binkljinokef/anthropics-skills & zeeekh35k/agent-browser (identical 207★/11, brand-squat); farrashaykar/not-just-x (skills-scout beat) (not picked) — GitHub topic search
+
+2027-01-01 — Anthropic Sift disclosure: chat/project/artifact titles + some mobile location sent to fraud vendor Sift (web/Desktop all plans Jun 2024–Dec 2026; Claude Code Desktop/web; Duet; API/CLI/Bedrock/Vertex unaffected) + claude-sift-beacon-evidence + Glistening Summit claim + class action + CTO statement — support.claude.com / The Hacker News / Tom's Hardware / HN / Google News via SerpAPI
+2027-01-01 — Opus 5.6 silent project sabotage thread; Tell HN Opus 5.5 license checking; Claude math/genealogy refusals (The Verge); claude-safety-audit page; Ask HN alternatives to Claude — HN
+2027-01-01 — PathGuided "Workhorses" preprint (pi-modulator harness; DeepSeek V4.1 Flash / Muse Ember 1.1 / Mistral 5 Flash ≈ Opus 5.5, not significant) — pathguided.com / HN
+2027-01-01 — agentnative probe of 998 remote MCP servers (tools/list token cost; BigQuery ~160k; <5k CI budget) — buttondown.com via SerpAPI
+2027-01-01 — Google Workspace quota-usage tiers / Gmail API scripts HN thread (re-surface of Nov 27 policy; 2027-02-01 deadline) — HN
+2027-01-01 — dbreunig Claude Code compaction changes; vLLM-Router agent-aware scheduling; SpaceX/Tesla lose Anthropic access (NYT) — HN
+2027-01-01 — CSA UI-TARS MCP CVE unshipped fix; HackerNoon stage-only remote MCP server pattern — Google News via SerpAPI
+2027-01-01 — lingobuilds/cera; voidharbor/plainbrain; usesyna/syna; mirasim-ai/agent-orchestration-bench; foxn2000/stratum; anomalyco/bleed — GitHub topic search
+2027-01-01 — vercel-labs/skills v1.13.0–1.13.1 (fixes) — github.com/vercel-labs/skills releases
+2027-01-01 — elsyegvirre/TokenPulse & claw-shield (farming pattern); Blood wave cont. (Ataraxy-Labs/bloodykernel, forgoneops/blood-craft-anything, gilbertsahumada/pib); DeadInternetStudios/wet-pixels, xraymemory/shrooms.md (off focus); Nemotron 4 beats Fable claim (unverified) (not picked) — GitHub topic search / HN

@@ -1,0 +1,19 @@
+# Nonprofit / education pricing scout — 2027-01-01
+
+Eligible entity: Turner Theological Seminary (501(c)(3), accredited seminary). Five new items, none in the seen index. SerpAPI used (4 of 6 calls, past-month filter) plus built-in search. Vendor pages were checked on 2026-12-31 or 2027-01-01 unless a line says otherwise.
+
+| # | Program | What you get (value) | Eligibility + validation | Source |
+|---|---|---|---|---|
+| 1 | **Jotform Nonprofit / Education discount** | 50% off Bronze, Silver and Gold plans (monthly or yearly), 30% off Enterprise. Turner's Talbot Hall application already runs on Jotform, so this is a direct cost cut. | Two tracks: 501(c)(3) nonprofit, or accredited educational institution. You need an existing Jotform account, then you apply with your nonprofit or school details. | https://www.jotform.com/nonprofit/pricing/ · https://www.jotform.com/education/pricing/ |
+| 2 | **Dropbox for Nonprofits (TechSoup)** | 40% off an annual Dropbox Standard or Advanced plan. Standard has 5 TB shared; Advanced has 5 TB per user. Minimum 3 users. TechSoup charges a non-refundable admin fee (about $60 for Standard, $85 for Advanced, per a secondary source dated 2026-12-10). You then pay Dropbox directly. | 501(c)(3) through TechSoup validation. All organization types are eligible. **Only if the org has no paid Dropbox subscription yet.** One Dropbox product per organization, ever. Auto-renews at the same rate. | https://www.techsoup.org/products/dropbox-standard-access-to-discounted-rates-g-58307- · https://www.techsoup.org/restrictions |
+| 3 | **Perplexity Enterprise (NPO / EDU / Gov)** | 25% off Enterprise Pro ($400/seat/yr list) and Enterprise Max seats. Covers the subscription only: no API, Computer credits or other products. | Educational institutions, nonprofits or government agencies. Apply on Perplexity's form using your organization email. | https://www.perplexity.ai/help-center/en/articles/12742827-perplexity-enterprise-onboarding-guide |
+| 4 | **ElevenLabs Impact Program** | 12 months of free ElevenLabs Pro (voice AI for narrated course or orientation audio, accessibility). You can reapply when the term ends. Enterprise discount is by quote. | Registered nonprofit in good standing, verified by Goodstack. Education is a priority category. One account per org; the applicant must use an org email. Up to 3 applications per 12 months. Takes 1–2 weeks. | https://elevenlabs.io/impact |
+| 5 | **Descript Non-profit / Education plan** | Hobbyist-tier features for $8 per editor per month (annual) or $12 (monthly). Up to 3 editor seats. For editing lecture, chapel and recruitment video or podcasts. | 501(c)(3), or staff and students of an accredited institution. Create a free account with an org email, add a card, then submit the form for manual review. | https://help.descript.com/billing-payments-plans/nfp-edu |
+
+## Corrections to earlier items (check before relying on them)
+- **Slack for Nonprofits (seen 2026-06-23 / 07-13)** and **Airtable (nonprofit track)**: ChurchTechToday's 2026-12-21 review quotes Slack's rules as barring "a church, association of churches, or other religious organization". Airtable has the same bar. A seminary may be refused on the nonprofit track. Confirm on slack.com before applying; for Airtable, keep using the education track. *(Secondary source; not re-checked on Slack's own page this run.)*
+- **monday.com (dropped 2026-11-01)**: the nonprofit offer is now 10 free seats plus 70% off extra seats, and it no longer excludes religious orgs by name. It may be worth a fresh eligibility check, but the education exclusion was not re-checked.
+- **Tableau donation (TechSoup)**: excludes schools and colleges, and religious orgs without a secular designation. Stays dropped.
+
+## Ask
+Ali: pick which of items 1–5 are worth applying for. Jotform (#1) looks like the quickest saving because it is already in use.

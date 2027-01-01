@@ -60,3 +60,9 @@ Format: `YYYY-MM-DD — program/vendor — source`.
 2026-12-01 — Docusign for Nonprofits (30% eSignature / 50% IAM first 25 seats; annual; Goodstack) — https://goodstack.org/software-discounts/docusign
 2026-12-01 — Sanity non-profit plan (free Growth-equivalent, 25 users; small edu eligible; needs project ID) — https://www.sanity.io/docs/platform-management/non-profit-plan
 2026-12-01 — Checked/dropped: Resend for Nonprofits (excludes schools + religious congregations); Grammarly for Nonprofits (discontinued); Postman for Nonprofits (page 404); Figma (no nonprofit program)
+2027-01-01 — Jotform Nonprofit/Education (50% off Bronze/Silver/Gold, 30% Enterprise; existing account required) — https://www.jotform.com/nonprofit/pricing/
+2027-01-01 — Dropbox for Nonprofits via TechSoup (40% off annual Standard/Advanced, min 3 users; no existing paid sub; once per org) — https://www.techsoup.org/products/dropbox-standard-access-to-discounted-rates-g-58307-
+2027-01-01 — Perplexity Enterprise NPO/EDU (25% off Enterprise Pro/Max seats; form w/ org email) — https://www.perplexity.ai/help-center/en/articles/12742827-perplexity-enterprise-onboarding-guide
+2027-01-01 — ElevenLabs Impact Program (12 mo free Pro; Goodstack; edu prioritized) — https://elevenlabs.io/impact
+2027-01-01 — Descript Non-profit/Education plan ($8/editor/mo annual, ≤3 editors) — https://help.descript.com/billing-payments-plans/nfp-edu
+2027-01-01 — Flagged: Slack + Airtable nonprofit tracks reportedly exclude religious orgs (ChurchTechToday 2026-12-21); monday.com now 10 free seats, religious exclusion removed (recheck edu exclusion); Tableau donation excludes schools/religious (stays dropped)

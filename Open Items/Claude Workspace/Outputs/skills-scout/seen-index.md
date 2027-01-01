@@ -1011,3 +1011,13 @@ Format: `YYYY-MM-DD — name — source`.
 2026-12-31 — ivaldesb/mcp-check (Go CI gate for MCP servers: contract/schema, stdout pollution, token budget, safe fuzzing, SARIF; MIT ★2; Dec 30) — github.com/ivaldesb/mcp-check (Tier 4)
 2026-12-31 — Mentioum/decision-mcp (local decision-model MCP: typed yes/no/choice/score, versioned JSON rubrics; MIT ★5; Dec 29) — github.com/Mentioum/decision-mcp (Tier 4)
 2026-12-31 — usesyna/syna (self-hosted workspace + permission-aware MCP, per-item confidentiality for people/search/agents; AGPL-3.0 ★36; Dec 29) — github.com/usesyna/syna (Tier 4)
+
+<!-- 2027-01-01 run -->
+2027-01-01 — handsontable-skills plugin (Handsontable data grid + HyperFormula headless formula engine skills; Verified developer tier) — claude.com/plugins/handsontable-skills (Tier 1)
+2027-01-01 — quant-vivek/mcp-understudy (record MCP server declarations to JSON; offline mock; verify fails build on breaking changes; MIT, PyPI; Dec 31) — github.com/quant-vivek/mcp-understudy (Tier 4)
+2027-01-01 — Tarik-ys/mcp-diet (MCP token-bloat audit, manifest diff PR gate, cross-server tool-overlap detector; MIT stdlib; Dec 31) — github.com/Tarik-ys/mcp-diet (Tier 4)
+2027-01-01 — Kairin666/mcp-skill-guard (pre-install static scanner for MCP configs/SKILL.md/CLAUDE.md, 30 OWASP-LLM rules, SARIF; MIT; Dec 31) + SitePoint vetting guide (Jan 1) — github.com/Kairin666/mcp-skill-guard ; sitepoint.com/how-to-vet-claude-code-skills-plugins-and-mcp-servers-before-you-install-them (Tier 4)
+2027-01-01 — viakelso/kelso (agent credential gateway: broker holds creds, scoped access, approvals, audit; GitHub/Google/Notion/any MCP/HTTP; Apache-2.0; no release yet; Dec 29) — github.com/viakelso/kelso (Tier 4)
+2027-01-01 — kmm405sa-cyber/ctxproof (offline deterministic verification of AI code diffs; claim contracts verified/refuted/unverified; evidence manifests; MIT; Jan 1) — github.com/kmm405sa-cyber/ctxproof (Tier 4)
+2027-01-01 — VitexSoftware/mcprack (self-hosted MCP/LLM gateway + server catalog, per-user proxy, Vaultwarden creds, OpenTelemetry, .deb; MIT ★6) — github.com/VitexSoftware/mcprack (Tier 4)
+2027-01-01 — 21st-dev/claude-code-plugin (21st.dev remote MCP + skills: find/show/check UI components, taste memory; sign-in required) — github.com/21st-dev/claude-code-plugin (Tier 2/3)

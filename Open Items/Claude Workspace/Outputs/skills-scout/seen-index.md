@@ -1021,3 +1021,12 @@ Format: `YYYY-MM-DD — name — source`.
 2027-01-01 — kmm405sa-cyber/ctxproof (offline deterministic verification of AI code diffs; claim contracts verified/refuted/unverified; evidence manifests; MIT; Jan 1) — github.com/kmm405sa-cyber/ctxproof (Tier 4)
 2027-01-01 — VitexSoftware/mcprack (self-hosted MCP/LLM gateway + server catalog, per-user proxy, Vaultwarden creds, OpenTelemetry, .deb; MIT ★6) — github.com/VitexSoftware/mcprack (Tier 4)
 2027-01-01 — 21st-dev/claude-code-plugin (21st.dev remote MCP + skills: find/show/check UI components, taste memory; sign-in required) — github.com/21st-dev/claude-code-plugin (Tier 2/3)
+
+<!-- 2027-01-02 run -->
+2027-01-02 — Claude Desktop v20.12914.0 (Dec 31; Windows low-memory crash fixes, built-in browser site-crash fix, Win10 BSOD fallback start mode 90 days disables Code terminal/! commands, sshConfigs startDirectory, SSH Code sessions for AWS IAM IC/Google sign-in) — claude.com/docs/cowork/changelog (Tier 1)
+2027-01-02 — Dec 27 Cowork / Claude Code web cloud-session file loss (check window widened to 10:40–11:30 UTC; keep old session, continue in new) — status.claude.com/incidents/vvbkfxvwkx5m ; techtimes.com ; casrai.org (Tier 1 status + Tier 2 press)
+2027-01-02 — Credit Union Ledger MCP (creditunions.online/mcp; free, no key, read-only; 9 tools; 4,299 CUs NCUA Q2 2026, peer percentiles, offices; CC BY 4.0 JSON API) — resolves 2027-01-01 skipped "unnamed FDIC+NCUA call-report MCP" — creditunions.online/developers (Tier 4)
+2027-01-02 — LendingWise LOS MCP (pipeline/conditions queries + create/update loans from docs, user-permission scoped, no borrowers; Dec 15) [backfilled] — lendingwise.releasenotes.io (Tier 2)
+2027-01-02 — molarmuaz/SkillForum (self-hosted zero-LLM skill registry: Bayesian trust, typed failure isolation, deterministic write-gates vs secrets/PII/IDs/injection, versioning, RBAC, MCP + SKILL.md, Docker; MIT; Dec 29) — github.com/molarmuaz/SkillForum (Tier 4)
+2027-01-02 — vmware-skills family / VMware-Pilot (plan, checkpoints, write-step confirmation, audit, best-effort rollback; shared policy library; 15 skills/14 MCPs) — github.com/vmware-skills (Tier 4)
+2027-01-02 — GHSA-c258-5chc-p923 MCP Inspector >=2.2.0 <=2.21.0 unbounded JSON.stringify of structuredContent DoS (fixed 2.22.0; Moderate 4.3; Jan 2) — github.com/modelcontextprotocol/inspector/security/advisories/GHSA-c258-5chc-p923 (Tier 1/2)
